@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/domains_lite.txt
 # License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 24 November 2026 00:02:56 UTC
-# Version: 2.22.0
+# Last modified: 01 December 2026 13:16:01 UTC
+# Version: 2.23.0
 # Syntax: domains (including possible subdomains)
-# Number of entries: 17832
+# Number of entries: 17910
 #
 # # Custom Allow & Blocklist # #
 #000001-1y.l.windowsupdate.com
@@ -4834,35 +4834,20 @@
 #notification.m365.svc.cloud.microsoft
 #notify.windows.com
 #novagccugaz-02.backend.gcc.nova.insights.svc.cloud.microsoft
-#novaprdauez-01.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdauez-01.frontend.prd.nova.insights.svc.cloud.microsoft
 #novaprdcacz-01.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdcusz-01.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdcusz-01.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdcusz-02.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdcusz-03.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdeus2-01.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdeus2-02.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdeus2-03.frontend.prd.nova.insights.svc.cloud.microsoft
 #novaprdjpez-01.backend.prd.nova.insights.svc.cloud.microsoft
-#novaprdjpez-01.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdnezz-01.backend.prd.nova.insights.svc.cloud.microsoft
-#novaprdnezz-01.frontend.prd.nova.insights.svc.cloud.microsoft
 #novaprdnezz-02.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdsazz-01.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdsazz-01.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdsazz-02.frontend.prd.nova.insights.svc.cloud.microsoft
 #novaprdsazz-03.frontend.prd.nova.insights.svc.cloud.microsoft
 #novaprdsazz-05.backend.prd.nova.insights.svc.cloud.microsoft
-#novaprdsazz-05.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprduksz-01.frontend.prd.nova.insights.svc.cloud.microsoft
 #novaprdwezz-01.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdwezz-01.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdwezz-02.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdwezz-03.backend.prd.nova.insights.svc.cloud.microsoft
 #novaprdwezz-03.frontend.prd.nova.insights.svc.cloud.microsoft
-#novaprdwus2-02.backend.prd.nova.insights.svc.cloud.microsoft
-#novaprdwus2-03.backend.prd.nova.insights.svc.cloud.microsoft
 #nrtdatarelay-gcc.protection.outlook.com
 #nrtdatarelay.protection.outlook.com
 #ns.helix.live.com
@@ -6210,7 +6195,6 @@
 #ssu2.manage.microsoft.com
 #standards.edu.svc.cloud.microsoft
 #statics.admin.teams.cdn.office.net
-#stats.update.microsoft.com
 #statsfe.update.microsoft.com
 #statsfe.update.microsoft.com.nsatc.net
 #statsfe1.update.microsoft.com
@@ -13516,7 +13500,6 @@
 #apis.neu.mobile.m365.svc.cloud.microsoft
 #app.msit.tha.teams.cloud.microsoft
 #app.tha.teams.cloud.microsoft
-#appo.us1.glint.cloud.microsoft
 #appriver3651006285.sharepoint.com
 #appriver3651007637-my.sharepoint.com
 #appriver3651009905-my.sharepoint.com
@@ -13574,8 +13557,6 @@
 #attend7.teams.cloud.microsoft
 #au.public-teams.prod.ml.cdn.office.net
 #au.sharepointonline.com
-#au1.glint.cloud.microsoft
-#au1stage.glint.cloud.microsoft
 #aubaliment10210p.sharepoint.com
 #auea.sbcmainipp.sdg.teams.cloud.microsoft
 #auea.sbcobipp.sdg.teams.cloud.microsoft
@@ -14145,7 +14126,6 @@
 #etudunivparis8fr-my.sharepoint.com
 #eu.mobile.m365.svc.cloud.microsoft
 #eu.sharepointonline.com
-#eu1.glint.cloud.microsoft
 #euno.dm.sdg.teams.cloud.microsoft
 #euno2.sbcmainipp.sdg.teams.cloud.microsoft
 #eunodf.ipp.sdg.teams.cloud.microsoft
@@ -14365,7 +14345,6 @@
 #gcbeorg.sharepoint.com
 #gcc.approvals.teams.cloud.microsoft
 #gcc.augloop.svc.cloud.microsoft
-#gcc.glint.cloud.microsoft
 #gcc.hive.forms.cloud.microsoft
 #gcc.signalr.forms.cloud.microsoft
 #gcc.teams.cloud.microsoft
@@ -14373,7 +14352,6 @@
 #gcck.hive.forms.cloud.microsoft
 #gccm.graphservice.ediscovery.gcc.svc.cloud.microsoft
 #gccm.proxyservice.ediscovery.gcc.svc.cloud.microsoft
-#gccstage.glint.cloud.microsoft
 #gccu.signalr.forms.cloud.microsoft
 #gdognet.sharepointonline.com
 #gdogneta.sharepointonline.com
@@ -15845,8 +15823,6 @@
 #urlshortener-int.teams.cloud.microsoft
 #urlshortener.teams.cloud.microsoft
 #us.sharepointonline.com
-#us1.glint.cloud.microsoft
-#us1stagew.glint.cloud.microsoft
 #usc-onenote.officeapps.live.com
 #usea.dm.sdg.teams.cloud.microsoft
 #usea.sbcmainipp.sdg.teams.cloud.microsoft
@@ -16046,7 +16022,6 @@
 #www.df.goals.cloud.microsoft
 #www.edognet11.sharepointonline.com
 #www.engage.cloud.microsoft
-#www.eu1.glint.cloud.microsoft
 #www.eu2s-excel-vipcollab.officeapps.live.com
 #www.fast-apacrm-ma-us.sharepointonline.com
 #www.fast-edog-ma.sharepointonline.com
@@ -16129,7 +16104,6 @@
 #www.unsubscribe-spdf-1.microservice.sharepointonline.com
 #www.unsubscribe-tb1.microservice.sharepointonline.com
 #www.unsubscribe-tb2.microservice.sharepointonline.com
-#www.us1.glint.cloud.microsoft
 #www.viva.cloud.microsoft
 #www.websocketproxy.sharepointonline.com
 #wwwq.cloud.microsoft
@@ -26211,6 +26185,7 @@ azure.bingads.trafficmanager.net
 azurecsi.analytics.visualstudio.com
 azurewatson.microsoft.com
 azurewatsontest.microsoft.com
+bc72862f-642f-42d9-a499-1e317f4253ae.ods.opinsights.azure.com.reddog.microsoft.com
 bingads.trafficmanager.net
 bingadsedgeextension-prod.trafficmanager.net
 bn2-ris-ap-prod-atm.trafficmanager.net
@@ -26602,10 +26577,13 @@ xpaywalletcdn-prod.azureedge.net
 3d85ebb325bd9237c4d2401c6380dfc6.measure.microsoft.com
 49f84812503d9326216a29604c17acbe.measure.microsoft.com
 550619a5-103f-4544-9d9e-56c8b20d2df8.rddiagnostics-g-us-r1.wvd.microsoft.com
+5900516a-adab-46c4-a80a-2d0f72ee0b20.rddiagnostics-g-ca-r1.wvd.microsoft.com
 5918a686-9287-4c4a-aae1-5d54ca4ecabc.rddiagnostics-g-us-r1.wvd.microsoft.com
 65014fa047741792ae0d53b0c2d4f06d.measure.microsoft.com
+702475f8-da70-4155-9458-b1cfaf5af484.rddiagnostics-g-in-r1.wvd.microsoft.com
 71574faf-e7ba-460a-b3bf-b885b9abbe9e.rddiagnostics-g-us-r1.wvd.microsoft.com
 71b495bf8b574c9f2d065668db73187d.measure.microsoft.com
+958ab675-2d01-4c80-a3c9-711a0916dabb.rddiagnostics-g-jp-r1.wvd.microsoft.com
 9dfdff8a-860b-44a1-9232-7af1f8528c14.rddiagnostics-g-us-r1.wvd.microsoft.com
 a.clarity.ms
 a.events.data.microsoft.com
@@ -26662,6 +26640,7 @@ api.pstnmonitoring.skype.com
 app.analytics.microsoft.com
 app.analytics.visualstudio.com
 applicationinsights.microsoft.com
+appo.us1.glint.cloud.microsoft
 apps-its-us-deloitteu.analytics.visualstudio.com
 apps.report.clarity.ms
 appservice-diagnostics.trafficmanager.net
@@ -26681,6 +26660,8 @@ au-v20.events.data.microsoft.com
 au-v20.events.endpoint.security.microsoft.com
 au.events.data.trafficmanager.net
 au.vortex.data.trafficmanager.net
+au1.glint.cloud.microsoft
+au1stage.glint.cloud.microsoft
 audiofingerprint.ar.glbdns.microsoft.com
 avdab-p-corniche-events-relay.trafficmanager.net
 avdab-s-corniche-events-relay.trafficmanager.net
@@ -26810,6 +26791,7 @@ data.trafficmanager.net
 data.tvdownload.microsoft.com
 data.us2.messaging.microsoft.com
 data1.us2.messaging.microsoft.com
+datainsights.office.com
 datatransfer.microsoft.com
 db5-eap.settings-win.data.microsoft.com.akadns.net
 db5.settings-win.data.microsoft.com.akadns.net
@@ -26874,6 +26856,7 @@ eu-v20.events.endpoint.security.microsoft.com
 eu.aria.events.data.trafficmanager.net
 eu.blobcollector.events.data.trafficmanager.net
 eu.events.data.trafficmanager.net
+eu1.glint.cloud.microsoft
 eu1stage.glint.cloud.microsoft
 euc-excel-telemetry.wac.trafficmanager.net
 euc-powerpoint-telemetry.wac.trafficmanager.net
@@ -26881,6 +26864,7 @@ euc-word-telemetry.wac.trafficmanager.net
 eudfmeventsapiprod.trafficmanager.net
 eurffc-word-telemetry.wac.trafficmanager.net
 eurw.profile.mesh.cloud.microsoft
+eventhub.windows.net
 events-ppe1u.xboxlive.com
 events-sandbox.data.microsoft.com
 events-stg.corp.linkedin.com
@@ -26910,6 +26894,7 @@ eyglobaltaxplatformk.analytics.visualstudio.com
 f.clarity.ms
 f.perf.linkedin.com
 f5bbbc845476e363a1ee9ba2f2e33124.measure.microsoft.com
+fb7a9ab7-9a44-49c0-9a8b-a85a53bdd709.rddiagnostics-g-jp-r1.wvd.microsoft.com
 federatedprofile.skype.com
 feedback.adcenter.microsoft.com
 feedback.adcenter.msn.com
@@ -26933,7 +26918,10 @@ floodgatesurveyschema.svc.cloud.microsoft
 fraudeventsvc-ppe.trafficmanager.net
 g.clarity.ms
 g.perf.linkedin.com
+gcc.glint.cloud.microsoft
+gccstage.glint.cloud.microsoft
 geneva-dlp-monitoring.microsoft.com
+geneva.keyvault.datainsights.office.com
 geo-analytics-data.trafficmanager.net
 geo.hub.analytics.trafficmanager.net
 geo.settings-win.data.microsoft.com.akadns.net
@@ -27053,10 +27041,25 @@ nautilusdev.eventhub.windows.com
 noam.events.data.microsoft.com
 noam.events.data.trafficmanager.net
 novagccugaz-01.backend.gcc.nova.insights.svc.cloud.microsoft
+novaprdauez-01.backend.prd.nova.insights.svc.cloud.microsoft
+novaprdcusz-02.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdcusz-03.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdeus2-01.backend.prd.nova.insights.svc.cloud.microsoft
+novaprdeus2-02.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdeus2-03.backend.prd.nova.insights.svc.cloud.microsoft
+novaprdeus2-03.frontend.prd.nova.insights.svc.cloud.microsoft
+novaprdjpez-01.frontend.prd.nova.insights.svc.cloud.microsoft
+novaprdnezz-01.backend.prd.nova.insights.svc.cloud.microsoft
+novaprdnezz-01.frontend.prd.nova.insights.svc.cloud.microsoft
+novaprdsazz-01.backend.prd.nova.insights.svc.cloud.microsoft
+novaprdsazz-02.frontend.prd.nova.insights.svc.cloud.microsoft
+novaprdsazz-05.frontend.prd.nova.insights.svc.cloud.microsoft
+novaprduksz-01.frontend.prd.nova.insights.svc.cloud.microsoft
+novaprdwezz-02.frontend.prd.nova.insights.svc.cloud.microsoft
+novaprdwezz-03.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdwus2-01.backend.prd.nova.insights.svc.cloud.microsoft
+novaprdwus2-02.backend.prd.nova.insights.svc.cloud.microsoft
+novaprdwus2-03.backend.prd.nova.insights.svc.cloud.microsoft
 o.clarity.ms
 oca.alpha.telemetry.microsoft.com
 oca.microsoft.com
@@ -27256,6 +27259,7 @@ ssp-prod-traffic-mgr-adq-beacon-eastus.trafficmanager.net
 ssp-prod-traffic-mgr-es-beacon-eastus.trafficmanager.net
 ssp-prod-traffic-mgr-es-lp-beacon-eastus.trafficmanager.net
 ssr-data-service.ei-ltx1.atd.stg.linkedin.com
+stats.update.microsoft.com
 stats1.update.microsoft.com
 stg-diagnostics.support.microsoft.com
 stg-supportdiagnostics.partners.extranet.microsoft.com
@@ -27341,7 +27345,9 @@ us-v20.events.data.trafficmanager.net
 us-v20.events.endpoint.security.microsoft.com
 us.aria.events.data.trafficmanager.net
 us.events.data.trafficmanager.net
+us1.glint.cloud.microsoft
 us1stage.glint.cloud.microsoft
+us1stagew.glint.cloud.microsoft
 us4-v20.events.data.microsoft.com
 us5-v20.events.data.microsoft.com
 userfeedback.microsoft.com
@@ -27401,6 +27407,7 @@ www.data.linkedin.com
 www.data.stg.linkedin.com
 www.ela4-monitor30.prod.linkedin.com
 www.engmetricsautodeployable.corp.linkedin.com
+www.eu1.glint.cloud.microsoft
 www.events-ppe.gtm.xboxlive.com
 www.events.corp.linkedin.com
 www.feedback.windows.com
@@ -27423,6 +27430,7 @@ www.sls.update.microsoft.com.akadns.net
 www.sn1-collection-df.location.live.net
 www.sqmtest.microsoft.com
 www.tracking-hub.stg.linkedin.com
+www.us1.glint.cloud.microsoft
 www.xb1ingestionv2.xboxlive.com
 x.clarity.ms
 y.clarity.ms
@@ -37004,6 +37012,7 @@ xfocusrealtimeingestion.xboxlive.com
 02.catchpoint.ams1.appnexus.com
 02.catchpoint.sin1.appnexus.com
 02.git.corp.appnexus.com
+02.jamf-fe.nym2.appnexus.com
 02.jh-api.nym2.appnexus.com
 02.lg.nym2.appnexus.com
 02.obs-worker.lax1.appnexus.com
@@ -37360,6 +37369,7 @@ console.appnexus.com
 consumermarketing.microsoft.com
 copilot-si.ads.trafficmanager.net
 copilot.ads.trafficmanager.net
+corp.appnexus.com
 crash-master.corp.appnexus.com
 crcdn01.adnxs-simple.com
 crcdn01.adnxs.com
@@ -37408,6 +37418,7 @@ eu-west-1.profile-api.ads.linkedin.com
 eu-west-1s.email.ads.linkedin.com
 eu.bingads.microsoft.com
 eu.si.bingads.microsoft.com
+exch-lb.fra1.appnexus.com
 exchange.corp.appnexus.com
 exp-zne1-ib.adnxs.com
 fastprodownloadsq.visualstudio.com
@@ -37572,6 +37583,7 @@ mta8.engage.windows.com
 mta9.engage.windows.com
 mx-filter-01.lax1.appnexus.com
 mx-filter-01.nym2.appnexus.com
+mxfilter02.corp.appnexus.com
 nginxlbtestpool1.lax1.appnexus.com
 nine-a.p.adnxs.com
 nirvana.bingads.microsoft.com
@@ -37604,6 +37616,7 @@ pbx.corp.appnexus.com
 pde.prvw.advertising.jp.msn.com
 photobucket.adnxs.com
 pixel-sync.trafficmanager.net
+pixel.ic-live.com
 pmfstream.appnexus.com
 pop-lor1-lx.rtb.linkedin.com
 pop-lor1-tg.rtb.linkedin.com
@@ -37615,6 +37628,7 @@ portal.appnexus.com
 ppe.adsyndication.msn.com
 prebid.adnxs-simple.com
 prebid.adnxs.com
+prebid.ams3.adnxs-simple.com
 prebid.ams3.adnxs.com
 prebid.ams3.adnxs.net
 prebid.appnexus.com
@@ -37906,6 +37920,7 @@ dl510.microsoft-essentials.com
 dns.office365-cloud.com
 docsigninapp.azurefd.net
 docsigninauth1.azurefd.net
+documentos.microsoft-waresystems.com
 dsxc-e6gygdb9dab2auhz.z01.azurefd.net
 dvtl7.microsoft-alerting.com
 egestorusms2026.blob.core.windows.net
@@ -37936,18 +37951,22 @@ khanmarine.blob.core.windows.net
 klportmainjokecaseport.z14.web.core.windows.net
 konimpex.blob.core.windows.net
 leasecom.blob.core.windows.net
+locality.microsoft-alerts.net
 login.microsoft-login.live
 login.microsoft-office.live
 login.microsoftonline.office365-auth.com
+lumifill.microsoft-alerting.com
 lw.cdn-image.microsoft-shop.com
 mailcurrentlylogin.z20.web.core.windows.net
 mgt.microsoft-cdn.org
 microsoft-0r.github.io
 microsoft-3377sports.com
 microsoft-360es.com
+microsoft-365-user-auth-2-access-private-files.live
 microsoft-365.cloud
 microsoft-365.com.cn
 microsoft-365.fr
+microsoft-365.id
 microsoft-365.net
 microsoft-365.network
 microsoft-395.com
@@ -37966,6 +37985,7 @@ microsoft-alerts.net
 microsoft-alerts.org
 microsoft-app.com
 microsoft-assist.com
+microsoft-auth-check.com
 microsoft-auth-logins.com
 microsoft-auth.online
 microsoft-auth.support
@@ -37982,6 +38002,7 @@ microsoft-calendar.com
 microsoft-cdn.cc
 microsoft-cdn.org
 microsoft-cdn.top
+microsoft-cedar-technologies.click
 microsoft-certification.com
 microsoft-cloud-cli.com
 microsoft-co.uk
@@ -37990,8 +38011,11 @@ microsoft-com.cc
 microsoft-com.com
 microsoft-com.fr
 microsoft-communication.com
+microsoft-copilot-edge.top
 microsoft-corp.com
+microsoft-crm.cn
 microsoft-dateserver.com
+microsoft-defender.be
 microsoft-defender.com
 microsoft-desk.com
 microsoft-desktop.com
@@ -38005,6 +38029,7 @@ microsoft-edu-tw.com
 microsoft-en.live
 microsoft-entra.net
 microsoft-entra.support
+microsoft-essentials.com
 microsoft-eu.fr
 microsoft-eu.org
 microsoft-excel-online.com
@@ -38024,12 +38049,18 @@ microsoft-hth-tiyu.com
 microsoft-ia.com
 microsoft-info.org
 microsoft-intune.com
+microsoft-intune.win
 microsoft-island.com
 microsoft-key.ru
+microsoft-live-online.com
+microsoft-liveye.com
+microsoft-login-747ameli-metamask-secure.com.ph
 microsoft-login-samergo.com
 microsoft-login-secure.com
+microsoft-login.app
 microsoft-login.biz
 microsoft-login.cloud
+microsoft-login.dev
 microsoft-login.it
 microsoft-login.live
 microsoft-login.org
@@ -38061,6 +38092,7 @@ microsoft-office365.net
 microsoft-office365.site
 microsoft-office365.zip
 microsoft-officeauth.com
+microsoft-officeonline.com
 microsoft-offlce.com
 microsoft-ofifce.com
 microsoft-onedirve.com
@@ -38079,6 +38111,7 @@ microsoft-online365.org
 microsoft-onllne.com
 microsoft-onmicrosoft.com
 microsoft-onthehub.com
+microsoft-organizations.com
 microsoft-orgwly.vip
 microsoft-ost-to-pst.com
 microsoft-outlook-secure.com
@@ -38104,6 +38137,7 @@ microsoft-sap.com
 microsoft-se.com
 microsoft-se.us
 microsoft-seattle.com
+microsoft-secure-auth.com
 microsoft-secure.net
 microsoft-secure.org
 microsoft-security-update.com
@@ -38136,12 +38170,14 @@ microsoft-suport.com.br
 microsoft-support-center.com
 microsoft-support-training.com
 microsoft-support.ca
+microsoft-support.co
 microsoft-support.com
 microsoft-support.es
 microsoft-support.help
 microsoft-support.info
 microsoft-support.net
 microsoft-support.win
+microsoft-surface.ir
 microsoft-surface.ru
 microsoft-system.com
 microsoft-t.com
@@ -38159,10 +38195,13 @@ microsoft-telemetry.cc
 microsoft-tems.com
 microsoft-titan.com
 microsoft-tools.com
+microsoft-tr.com
+microsoft-tr.xyz
 microsoft-tts-downloader.com
 microsoft-unofi.com
 microsoft-update-cdn.com
 microsoft-update.bid
+microsoft-update.ca
 microsoft-update.co
 microsoft-update.com
 microsoft-update.download
@@ -38185,6 +38224,7 @@ microsoft-windows-alert.info
 microsoft-windows-defender.com
 microsoft-windows-support.com
 microsoft-windows-update.com
+microsoft-windows.cc
 microsoft-windows.xyz
 microsoft-winupdate.com
 microsoft-workspace.live
@@ -38229,6 +38269,7 @@ ns2.microsoft-update.one
 office-1010-online.azurewebsites.net
 office365--microsoft.com
 office365-account.com
+office365-app.com
 office365-auth.com
 office365-authenticator.com
 office365-cloud.com
@@ -38243,6 +38284,7 @@ office365-mail.com
 office365-management.com
 office365-microsoft-online.com
 office365-microsoft.com
+office365-news.com
 office365-notifications.com
 office365-offer.com
 office365-outlook-microsoft.com
@@ -38257,10 +38299,12 @@ office365-teams.com
 office365-update.com
 office365-update.org
 office365-verifyonline.com
+office365.casa
 office365.cx
 office365.fit
 office365.homes
 office365.lol
+office365.nexus
 office365.su
 office365.website
 office365authboxfszazgqj0q1v8mgbfd4k9yrftvb11.azurewebsites.net
@@ -38331,17 +38375,25 @@ wss.windowsupdate-cdn.com
 www.faduciwup.z4.web.core.windows.net
 www.hennesseyllchabina677.blob.core.windows.net
 www.microsoft-careers.com
+www.microsoft-info.org
 www.microsoft-nav-upgrade.com
 www.microsoft-notifcation.com
+www.microsoft-ns1.com
+www.microsoft-pro.com
+www.microsoft-products.com
 www.microsoft-support.net
 www.microsoft-telemetry.at
 www.microsoft-update.name
 www.microsoft-update.support
+www.microsoft-us.com
 www.microsoft.tl
 www.msdnupdate.com
+www.msedge.store
+www.msn-analytics.com
 www.msn-health.com
 www.msn-microsoft.org
 www.office365-onedrive.com
+www.office365-update.com
 www.visualstudiofactory.com
 www.vmlpl.blob.core.windows.net
 www.zezevibo.z11.web.core.windows.net

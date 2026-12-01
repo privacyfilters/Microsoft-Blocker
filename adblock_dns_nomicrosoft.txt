@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/adblock_dns_nomicrosoft.txt
 ! License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 24 November 2026 00:02:52 UTC
-! Version: 2.22.0
+! Last modified: 01 December 2026 13:15:57 UTC
+! Version: 2.23.0
 ! Syntax: Adblock
-! Number of entries: 2163
+! Number of entries: 2180
 !
 !!! Wildcard rules !!!
 ||*microsoft*.com*^
@@ -876,7 +876,6 @@
 ||endpoint1-b0ecetbuabcdg9cp.z01.azurefd.net^
 ||ep-ae-v3g3ql87pk5y-akbxduh7hddch2dn.z01.azurefd.net^
 ||ep-nl-xvkzm8t3nie6-bbg2dyctccgqfzdy.z01.azurefd.net^
-||eventhub.windows.net^
 ||foluo.azureedge.net^
 ||fp-afd-nocache.azureedge.net^
 ||fp-afd.azureedge.net^
@@ -1081,6 +1080,7 @@
 ||euc-word-telemetry.wac.trafficmanager.net^
 ||eudfmeventsapiprod.trafficmanager.net^
 ||eurffc-word-telemetry.wac.trafficmanager.net^
+||eventhub.windows.net^
 ||eventservice.trafficmanager.net^
 ||excel-telemetry.wac.trafficmanager.net^
 ||fraudeventsvc-ppe.trafficmanager.net*^
@@ -1818,7 +1818,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||cuentanexoenlineaus.z5.web.core.windows.net^
 ||dashboard-proxy-sc-seas-z918z.falcon-core.microsoft-falcon.net^
 ||device.microsoft-voicemail-edriveonline.com^
-||dl510.microsoft-essentials.com^
 ||docsigninapp.azurefd.net^
 ||docsigninauth1.azurefd.net^
 ||dsxc-e6gygdb9dab2auhz.z01.azurefd.net^
@@ -1844,9 +1843,11 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-0r.github.io^
 ||microsoft-3377sports.com^
 ||microsoft-360es.com^
+||microsoft-365-user-auth-2-access-private-files.live^
 ||microsoft-365.cloud^
 ||microsoft-365.com.cn^
 ||microsoft-365.fr^
+||microsoft-365.id^
 ||microsoft-365.net^
 ||microsoft-365.network^
 ||microsoft-395.com^
@@ -1861,10 +1862,11 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-alert.com^
 ||microsoft-alerting.com*^
 ||microsoft-alerts.com^
-||microsoft-alerts.net^
+||microsoft-alerts.net*^
 ||microsoft-alerts.org*^
 ||microsoft-app.com^
 ||microsoft-assist.com^
+||microsoft-auth-check.com^
 ||microsoft-auth-logins.com^
 ||microsoft-auth.online^
 ||microsoft-auth.support^
@@ -1881,6 +1883,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-cdn.cc*^
 ||microsoft-cdn.org*^
 ||microsoft-cdn.top^
+||microsoft-cedar-technologies.click^
 ||microsoft-certification.com^
 ||microsoft-cloud-cli.com^
 ||microsoft-co.uk^
@@ -1889,8 +1892,11 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-com.com^
 ||microsoft-com.fr^
 ||microsoft-communication.com^
+||microsoft-copilot-edge.top^
 ||microsoft-corp.com^
+||microsoft-crm.cn^
 ||microsoft-dateserver.com^
+||microsoft-defender.be*^
 ||microsoft-defender.com^
 ||microsoft-desk.com^
 ||microsoft-desktop.com^
@@ -1904,6 +1910,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-en.live*^
 ||microsoft-entra.net^
 ||microsoft-entra.support^
+||microsoft-essentials.com*^
 ||microsoft-eu.fr^
 ||microsoft-eu.org^
 ||microsoft-excel-online.com^
@@ -1921,14 +1928,20 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-help.cc^
 ||microsoft-hth-tiyu.com^
 ||microsoft-ia.com^
-||microsoft-info.org^
+||microsoft-info.org*^
 ||microsoft-intune.com^
+||microsoft-intune.win^
 ||microsoft-island.com^
 ||microsoft-key.ru^
+||microsoft-live-online.com^
+||microsoft-liveye.com^
+||microsoft-login-747ameli-metamask-secure.com.ph^
 ||microsoft-login-samergo.com^
 ||microsoft-login-secure.com^
+||microsoft-login.app^
 ||microsoft-login.biz^
 ||microsoft-login.cloud^
+||microsoft-login.dev^
 ||microsoft-login.it^
 ||microsoft-login.live*^
 ||microsoft-login.org^
@@ -1960,6 +1973,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-office365.site^
 ||microsoft-office365.zip^
 ||microsoft-officeauth.com^
+||microsoft-officeonline.com^
 ||microsoft-offlce.com^
 ||microsoft-ofifce.com^
 ||microsoft-onedirve.com^
@@ -1978,6 +1992,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-onllne.com^
 ||microsoft-onmicrosoft.com^
 ||microsoft-onthehub.com^
+||microsoft-organizations.com^
 ||microsoft-orgwly.vip^
 ||microsoft-ost-to-pst.com^
 ||microsoft-outlook-secure.com^
@@ -1986,8 +2001,8 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-pdf.com*^
 ||microsoft-platform.com^
 ||microsoft-ppe.cn^
-||microsoft-pro.com^
-||microsoft-products.com^
+||microsoft-pro.com*^
+||microsoft-products.com*^
 ||microsoft-protection.com^
 ||microsoft-puma.xyz^
 ||microsoft-qqq1332019.net^
@@ -2003,6 +2018,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-se.com^
 ||microsoft-se.us^
 ||microsoft-seattle.com^
+||microsoft-secure-auth.com^
 ||microsoft-secure.net^
 ||microsoft-secure.org^
 ||microsoft-security-update.com^
@@ -2035,12 +2051,14 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-support-center.com^
 ||microsoft-support-training.com^
 ||microsoft-support.ca^
+||microsoft-support.co^
 ||microsoft-support.com^
 ||microsoft-support.es^
 ||microsoft-support.help^
 ||microsoft-support.info^
 ||microsoft-support.net*^
 ||microsoft-support.win^
+||microsoft-surface.ir^
 ||microsoft-surface.ru*^
 ||microsoft-system.com^
 ||microsoft-t.com^
@@ -2058,10 +2076,13 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-tems.com^
 ||microsoft-titan.com^
 ||microsoft-tools.com^
+||microsoft-tr.com^
+||microsoft-tr.xyz^
 ||microsoft-tts-downloader.com^
 ||microsoft-unofi.com^
 ||microsoft-update-cdn.com^
 ||microsoft-update.bid^
+||microsoft-update.ca^
 ||microsoft-update.co^
 ||microsoft-update.com^
 ||microsoft-update.download^
@@ -2072,11 +2093,11 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-updatecdn.com^
 ||microsoft-updateservice.org^
 ||microsoft-upgrade.mobi^
-||microsoft-us.com^
+||microsoft-us.com*^
 ||microsoft-user.com^
 ||microsoft-verification.info^
 ||microsoft-verify.live^
-||microsoft-waresystems.com^
+||microsoft-waresystems.com*^
 ||microsoft-web.com^
 ||microsoft-webmail.com^
 ||microsoft-webverification.com^
@@ -2084,6 +2105,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-windows-defender.com^
 ||microsoft-windows-support.com^
 ||microsoft-windows-update.com^
+||microsoft-windows.cc^
 ||microsoft-windows.xyz^
 ||microsoft-winupdate.com^
 ||microsoft-workspace.live^
@@ -2103,7 +2125,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||msdn-update.com^
 ||msdn.online^
 ||msdnupdate.com*^
-||msedge.store^
+||msedge.store*^
 ||msft-azconnect.com^
 ||msft-config-service.com*^
 ||msft-encryptedfile.com^
@@ -2112,7 +2134,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||msft-mainlogin.com^
 ||msft-ncsi.com^
 ||msn-amazon.com^
-||msn-analytics.com^
+||msn-analytics.com*^
 ||msn-health.com*^
 ||msn-microsoft.org*^
 ||msn-service.co^
@@ -2123,6 +2145,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||office-1010-online.azurewebsites.net^
 ||office365--microsoft.com^
 ||office365-account.com^
+||office365-app.com^
 ||office365-auth.com*^
 ||office365-authenticator.com^
 ||office365-cloud.com*^
@@ -2137,6 +2160,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||office365-management.com^
 ||office365-microsoft-online.com^
 ||office365-microsoft.com^
+||office365-news.com^
 ||office365-notifications.com^
 ||office365-offer.com^
 ||office365-outlook-microsoft.com^
@@ -2151,10 +2175,12 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||office365-update.com*^
 ||office365-update.org*^
 ||office365-verifyonline.com^
+||office365.casa^
 ||office365.cx^
 ||office365.fit^
 ||office365.homes^
 ||office365.lol^
+||office365.nexus^
 ||office365.su^
 ||office365.website^
 ||office365authboxfszazgqj0q1v8mgbfd4k9yrftvb11.azurewebsites.net^
@@ -2171,21 +2197,12 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||retunanet.z27.web.core.windows.net^
 ||rubarodav.z1.web.core.windows.net^
 ||sanilbank.azurefd.net^
-||server2077.microsoft-essentials.com^
-||server31459.microsoft-essentials.com^
-||server42.microsoft-essentials.com^
-||signin.microsoft-defender.be^
 ||skx7ny4u92mqdtb3esieng-dyexeyh3gvebbhdv.z03.azurefd.net^
 ||sucursalgytport.z44.web.core.windows.net^
 ||sumalegapa.z16.web.core.windows.net^
 ||transmittedbankrecord.blob.core.windows.net^
 ||truexxnqeflq3-a6a0ewdpg9gfguad.z03.azurefd.net^
 ||turadozub.z23.web.core.windows.net^
-||update03.microsoft-essentials.com^
-||update04.microsoft-essentials.com^
-||update06.microsoft-essentials.com^
-||update07.microsoft-essentials.com^
-||update41.microsoft-essentials.com^
 ||usfintech.office365-live.com^
 ||verificacioninediata1.blob.core.windows.net^
 ||visualstudio-microsoft.com^

@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/adblock_dns_proper.txt
 ! License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 24 November 2026 00:02:53 UTC
-! Version: 2.22.0
+! Last modified: 01 December 2026 13:15:57 UTC
+! Version: 2.23.0
 ! Syntax: Adblock
-! Number of entries: 16215
+! Number of entries: 16229
 !
 ! ! Custom Allow & Blocklist: windows update, defender, security, winget and vscode ! !
 ! Windows Update related Urls
@@ -4835,35 +4835,20 @@
 @@||notification.m365.svc.cloud.microsoft^
 @@||notify.windows.com^
 @@||novagccugaz-02.backend.gcc.nova.insights.svc.cloud.microsoft^
-@@||novaprdauez-01.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdauez-01.frontend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdcacz-01.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdcusz-01.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdcusz-01.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdcusz-02.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdcusz-03.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdeus2-01.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdeus2-02.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdeus2-03.frontend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdjpez-01.backend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdjpez-01.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdnezz-01.backend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdnezz-01.frontend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdnezz-02.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdsazz-01.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdsazz-01.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdsazz-02.frontend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdsazz-03.frontend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdsazz-05.backend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdsazz-05.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprduksz-01.frontend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdwezz-01.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdwezz-01.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdwezz-02.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdwezz-03.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||novaprdwezz-03.frontend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdwus2-02.backend.prd.nova.insights.svc.cloud.microsoft^
-@@||novaprdwus2-03.backend.prd.nova.insights.svc.cloud.microsoft^
 @@||nrtdatarelay-gcc.protection.outlook.com^
 @@||nrtdatarelay.protection.outlook.com^
 @@||ns.helix.live.com^
@@ -6211,7 +6196,6 @@
 @@||ssu2.manage.microsoft.com^
 @@||standards.edu.svc.cloud.microsoft^
 @@||statics.admin.teams.cdn.office.net^
-@@||stats.update.microsoft.com^
 @@||statsfe.update.microsoft.com^
 @@||statsfe.update.microsoft.com.nsatc.net^
 @@||statsfe1.update.microsoft.com^
@@ -14202,7 +14186,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||endpoint1-b0ecetbuabcdg9cp.z01.azurefd.net^
 ||ep-ae-v3g3ql87pk5y-akbxduh7hddch2dn.z01.azurefd.net^
 ||ep-nl-xvkzm8t3nie6-bbg2dyctccgqfzdy.z01.azurefd.net^
-||eventhub.windows.net^
 ||foluo.azureedge.net^
 ||fp-afd-nocache.azureedge.net^
 ||fp-afd.azureedge.net^
@@ -14420,7 +14403,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||az416426.vo.msecnd.net^
 ||b.perf.linkedin.com^$important
 ||beacons.trafficmanager.net^
-||beta.stats.update.microsoft.com^$important
 ||bf-analytics-tracker-tm.trafficmanager.net^
 ||blobcollectorcommon.trafficmanager.net^
 ||c.perf.linkedin.com^$important
@@ -14479,6 +14461,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||euc-word-telemetry.wac.trafficmanager.net^
 ||eudfmeventsapiprod.trafficmanager.net^
 ||eurffc-word-telemetry.wac.trafficmanager.net^
+||eventhub.windows.net^
 ||events-stg.corp.linkedin.com^$important
 ||events.corp.linkedin.com^$important
 ||events.endpoint.security.microsoft.com^$important
@@ -14513,10 +14496,25 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||monitoring.ppe.sls.microsoft.com^$important
 ||monitoring.sls.microsoft.com^$important
 ||novagccugaz-01.backend.gcc.nova.insights.svc.cloud.microsoft^$important
+||novaprdauez-01.backend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdcusz-02.backend.prd.nova.insights.svc.cloud.microsoft^$important
 ||novaprdcusz-03.frontend.prd.nova.insights.svc.cloud.microsoft^$important
 ||novaprdeus2-01.backend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdeus2-02.frontend.prd.nova.insights.svc.cloud.microsoft^$important
 ||novaprdeus2-03.backend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdeus2-03.frontend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdjpez-01.frontend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdnezz-01.backend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdnezz-01.frontend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdsazz-01.backend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdsazz-02.frontend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdsazz-05.frontend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprduksz-01.frontend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdwezz-02.frontend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdwezz-03.backend.prd.nova.insights.svc.cloud.microsoft^$important
 ||novaprdwus2-01.backend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdwus2-02.backend.prd.nova.insights.svc.cloud.microsoft^$important
+||novaprdwus2-03.backend.prd.nova.insights.svc.cloud.microsoft^$important
 ||oms-analytics.trafficmanager.net^
 ||partnerfraudevents.trafficmanager.net^
 ||pb-api-logging.trafficmanager.net^
@@ -14606,6 +14604,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||ssp-prod-traffic-mgr-es-beacon-eastus.trafficmanager.net^
 ||ssp-prod-traffic-mgr-es-lp-beacon-eastus.trafficmanager.net^
 ||ssr-data-service.ei-ltx1.atd.stg.linkedin.com^$important
+||stats.update.microsoft.com^$important
 ||stats1.update.microsoft.com^$important
 ||sti.profileconnector.outlook.com^$important
 ||teams-events-data.trafficmanager.net^
@@ -14618,7 +14617,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||telemetry.eastus2.ame.arcdataservices.trafficmanager.net^
 ||telemetry.southcentralus.ame.arcdataservices.trafficmanager.net^
 ||telemetry.westeurope.ame.arcdataservices.trafficmanager.net^
-||test.stats.update.microsoft.com^$important
 ||tm-analytics-pr.trafficmanager.net^
 ||tm-clarity-tag.trafficmanager.net^
 ||tm-enrollment-telemetry-datacore.trafficmanager.net^
@@ -14640,7 +14638,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||us-mesh-events-data-leafs.trafficmanager.net^
 ||vstelemetry.trafficmanager.net^
 ||win-global-asimov-leafs-events-data.trafficmanager.net^
-||winbeta.stats.update.microsoft.com^$important
 ||word-telemetry.wac.trafficmanager.net^
 ||wttwebsiteprodapi-liveevents.trafficmanager.net^
 ||www.sls.update.microsoft.com.akadns.net^$important
@@ -16052,8 +16049,10 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||login.microsoft-office.live^
 ||mailcurrentlylogin.z20.web.core.windows.net^
 ||microsoft-0r.github.io^
+||microsoft-365-user-auth-2-access-private-files.live^
 ||microsoft-365.cloud^
 ||microsoft-365.fr^
+||microsoft-365.id^
 ||microsoft-365.net^
 ||microsoft-365.network^
 ||microsoft-africa.org^
@@ -16066,9 +16065,13 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-cdn.cc^
 ||microsoft-cdn.org^
 ||microsoft-cdn.top^
+||microsoft-cedar-technologies.click^
 ||microsoft-co.uk^
 ||microsoft-com.cc^
 ||microsoft-com.fr^
+||microsoft-copilot-edge.top^
+||microsoft-crm.cn^
+||microsoft-defender.be^
 ||microsoft-dns.top^
 ||microsoft-en.live^
 ||microsoft-entra.net^
@@ -16082,9 +16085,12 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-google.top^
 ||microsoft-help.cc^
 ||microsoft-info.org^
+||microsoft-intune.win^
 ||microsoft-key.ru^
+||microsoft-login.app^
 ||microsoft-login.biz^
 ||microsoft-login.cloud^
+||microsoft-login.dev^
 ||microsoft-login.it^
 ||microsoft-login.live^
 ||microsoft-login.org^
@@ -16132,11 +16138,13 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-store.co^
 ||microsoft-storeupdater.top^
 ||microsoft-support.ca^
+||microsoft-support.co^
 ||microsoft-support.es^
 ||microsoft-support.help^
 ||microsoft-support.info^
 ||microsoft-support.net^
 ||microsoft-support.win^
+||microsoft-surface.ir^
 ||microsoft-surface.ru^
 ||microsoft-target.xyz^
 ||microsoft-teams-co.in^
@@ -16146,7 +16154,9 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-teams.sbs^
 ||microsoft-telemetry.at^
 ||microsoft-telemetry.cc^
+||microsoft-tr.xyz^
 ||microsoft-update.bid^
+||microsoft-update.ca^
 ||microsoft-update.co^
 ||microsoft-update.download^
 ||microsoft-update.name^
@@ -16158,6 +16168,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-verification.info^
 ||microsoft-verify.live^
 ||microsoft-windows-alert.info^
+||microsoft-windows.cc^
 ||microsoft-windows.xyz^
 ||microsoft-workspace.live^
 ||microsoft.berlin^
@@ -16191,6 +16202,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||nbtbankcomtest.z20.web.core.windows.net^
 ||office-1010-online.azurewebsites.net^
 ||office365-account.com^
+||office365-app.com^
 ||office365-auth.com^
 ||office365-authenticator.com^
 ||office365-cloud.com^
@@ -16203,6 +16215,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||office365-loginverify.com^
 ||office365-mail.com^
 ||office365-management.com^
+||office365-news.com^
 ||office365-notifications.com^
 ||office365-offer.com^
 ||office365-outlook.com^
@@ -16216,10 +16229,12 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||office365-update.com^
 ||office365-update.org^
 ||office365-verifyonline.com^
+||office365.casa^
 ||office365.cx^
 ||office365.fit^
 ||office365.homes^
 ||office365.lol^
+||office365.nexus^
 ||office365.su^
 ||office365.website^
 ||office365authboxfszazgqj0q1v8mgbfd4k9yrftvb11.azurewebsites.net^
@@ -16235,7 +16250,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||retunanet.z27.web.core.windows.net^
 ||rubarodav.z1.web.core.windows.net^
 ||sanilbank.azurefd.net^
-||signin.microsoft-defender.be^
 ||skx7ny4u92mqdtb3esieng-dyexeyh3gvebbhdv.z03.azurefd.net^
 ||sucursalgytport.z44.web.core.windows.net^
 ||sumalegapa.z16.web.core.windows.net^

@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/whitelist_domains_lite.txt
 # License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 24 November 2026 00:02:56 UTC
-# Version: 2.22.0
+# Last modified: 01 December 2026 13:16:01 UTC
+# Version: 2.23.0
 # Syntax: plain domains (whitelist)
-# Number of entries: 17347
+# Number of entries: 17321
 #
 # # Windows Update
 000001-1y.l.windowsupdate.com
@@ -4834,35 +4834,20 @@ notification-msit.devices.teams.cloud.microsoft
 notification.m365.svc.cloud.microsoft
 notify.windows.com
 novagccugaz-02.backend.gcc.nova.insights.svc.cloud.microsoft
-novaprdauez-01.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdauez-01.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdcacz-01.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdcusz-01.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdcusz-01.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdcusz-02.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdcusz-03.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdeus2-01.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdeus2-02.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdeus2-03.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdjpez-01.backend.prd.nova.insights.svc.cloud.microsoft
-novaprdjpez-01.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdnezz-01.backend.prd.nova.insights.svc.cloud.microsoft
-novaprdnezz-01.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdnezz-02.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdsazz-01.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdsazz-01.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdsazz-02.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdsazz-03.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdsazz-05.backend.prd.nova.insights.svc.cloud.microsoft
-novaprdsazz-05.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprduksz-01.frontend.prd.nova.insights.svc.cloud.microsoft
 novaprdwezz-01.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdwezz-01.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdwezz-02.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdwezz-03.backend.prd.nova.insights.svc.cloud.microsoft
 novaprdwezz-03.frontend.prd.nova.insights.svc.cloud.microsoft
-novaprdwus2-02.backend.prd.nova.insights.svc.cloud.microsoft
-novaprdwus2-03.backend.prd.nova.insights.svc.cloud.microsoft
 nrtdatarelay-gcc.protection.outlook.com
 nrtdatarelay.protection.outlook.com
 ns.helix.live.com
@@ -6210,7 +6195,6 @@ ssu1.manage.microsoft.com
 ssu2.manage.microsoft.com
 standards.edu.svc.cloud.microsoft
 statics.admin.teams.cdn.office.net
-stats.update.microsoft.com
 statsfe.update.microsoft.com
 statsfe.update.microsoft.com.nsatc.net
 statsfe1.update.microsoft.com
@@ -13517,7 +13501,6 @@ apis.mobile.m365.svc.cloud.microsoft
 apis.neu.mobile.m365.svc.cloud.microsoft
 app.msit.tha.teams.cloud.microsoft
 app.tha.teams.cloud.microsoft
-appo.us1.glint.cloud.microsoft
 appriver3651006285.sharepoint.com
 appriver3651007637-my.sharepoint.com
 appriver3651009905-my.sharepoint.com
@@ -13575,8 +13558,6 @@ attend.teams.cloud.microsoft
 attend7.teams.cloud.microsoft
 au.public-teams.prod.ml.cdn.office.net
 au.sharepointonline.com
-au1.glint.cloud.microsoft
-au1stage.glint.cloud.microsoft
 aubaliment10210p.sharepoint.com
 auea.sbcmainipp.sdg.teams.cloud.microsoft
 auea.sbcobipp.sdg.teams.cloud.microsoft
@@ -14146,7 +14127,6 @@ ethosmediasa-my.sharepoint.com
 etudunivparis8fr-my.sharepoint.com
 eu.mobile.m365.svc.cloud.microsoft
 eu.sharepointonline.com
-eu1.glint.cloud.microsoft
 euno.dm.sdg.teams.cloud.microsoft
 euno2.sbcmainipp.sdg.teams.cloud.microsoft
 eunodf.ipp.sdg.teams.cloud.microsoft
@@ -14366,7 +14346,6 @@ gblsma.sharepoint.com
 gcbeorg.sharepoint.com
 gcc.approvals.teams.cloud.microsoft
 gcc.augloop.svc.cloud.microsoft
-gcc.glint.cloud.microsoft
 gcc.hive.forms.cloud.microsoft
 gcc.signalr.forms.cloud.microsoft
 gcc.teams.cloud.microsoft
@@ -14374,7 +14353,6 @@ gcci.approvals.teams.cloud.microsoft
 gcck.hive.forms.cloud.microsoft
 gccm.graphservice.ediscovery.gcc.svc.cloud.microsoft
 gccm.proxyservice.ediscovery.gcc.svc.cloud.microsoft
-gccstage.glint.cloud.microsoft
 gccu.signalr.forms.cloud.microsoft
 gdognet.sharepointonline.com
 gdogneta.sharepointonline.com
@@ -15846,8 +15824,6 @@ urlshortener-emea.teams.cloud.microsoft
 urlshortener-int.teams.cloud.microsoft
 urlshortener.teams.cloud.microsoft
 us.sharepointonline.com
-us1.glint.cloud.microsoft
-us1stagew.glint.cloud.microsoft
 usc-onenote.officeapps.live.com
 usea.dm.sdg.teams.cloud.microsoft
 usea.sbcmainipp.sdg.teams.cloud.microsoft
@@ -16047,7 +16023,6 @@ www.df.engage.cloud.microsoft
 www.df.goals.cloud.microsoft
 www.edognet11.sharepointonline.com
 www.engage.cloud.microsoft
-www.eu1.glint.cloud.microsoft
 www.eu2s-excel-vipcollab.officeapps.live.com
 www.fast-apacrm-ma-us.sharepointonline.com
 www.fast-edog-ma.sharepointonline.com
@@ -16130,7 +16105,6 @@ www.unsubscribe-prod-2.microservice.sharepointonline.com
 www.unsubscribe-spdf-1.microservice.sharepointonline.com
 www.unsubscribe-tb1.microservice.sharepointonline.com
 www.unsubscribe-tb2.microservice.sharepointonline.com
-www.us1.glint.cloud.microsoft
 www.viva.cloud.microsoft
 www.websocketproxy.sharepointonline.com
 wwwq.cloud.microsoft
