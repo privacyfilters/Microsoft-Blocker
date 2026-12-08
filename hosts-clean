@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/hosts-clean
 # License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 01 December 2026 13:16:01 UTC
-# Version: 2.23.0
+# Last modified: 08 December 2026 05:00:43 UTC
+# Version: 2.24.1
 # Syntax: hosts (identical cleaner host with a different name without extra comments, if 'hosts' gives an error)
-# Number of entries: 17667
+# Number of entries: 17629
 #
 # # Custom Allow & Blocklist # #
 #0.0.0.0 000001-1y.l.windowsupdate.com
@@ -30401,7 +30401,6 @@
 0.0.0.0 dns.office365-cloud.com
 0.0.0.0 docsigninapp.azurefd.net
 0.0.0.0 docsigninauth1.azurefd.net
-0.0.0.0 documentos.microsoft-waresystems.com
 0.0.0.0 dsxc-e6gygdb9dab2auhz.z01.azurefd.net
 0.0.0.0 dvtl7.microsoft-alerting.com
 0.0.0.0 egestorusms2026.blob.core.windows.net
@@ -30432,22 +30431,18 @@
 0.0.0.0 klportmainjokecaseport.z14.web.core.windows.net
 0.0.0.0 konimpex.blob.core.windows.net
 0.0.0.0 leasecom.blob.core.windows.net
-0.0.0.0 locality.microsoft-alerts.net
 0.0.0.0 login.microsoft-login.live
 0.0.0.0 login.microsoft-office.live
 0.0.0.0 login.microsoftonline.office365-auth.com
-0.0.0.0 lumifill.microsoft-alerting.com
 0.0.0.0 lw.cdn-image.microsoft-shop.com
 0.0.0.0 mailcurrentlylogin.z20.web.core.windows.net
 0.0.0.0 mgt.microsoft-cdn.org
 0.0.0.0 microsoft-0r.github.io
 0.0.0.0 microsoft-3377sports.com
 0.0.0.0 microsoft-360es.com
-0.0.0.0 microsoft-365-user-auth-2-access-private-files.live
 0.0.0.0 microsoft-365.cloud
 0.0.0.0 microsoft-365.com.cn
 0.0.0.0 microsoft-365.fr
-0.0.0.0 microsoft-365.id
 0.0.0.0 microsoft-365.net
 0.0.0.0 microsoft-365.network
 0.0.0.0 microsoft-395.com
@@ -30466,7 +30461,6 @@
 0.0.0.0 microsoft-alerts.org
 0.0.0.0 microsoft-app.com
 0.0.0.0 microsoft-assist.com
-0.0.0.0 microsoft-auth-check.com
 0.0.0.0 microsoft-auth-logins.com
 0.0.0.0 microsoft-auth.online
 0.0.0.0 microsoft-auth.support
@@ -30483,7 +30477,6 @@
 0.0.0.0 microsoft-cdn.cc
 0.0.0.0 microsoft-cdn.org
 0.0.0.0 microsoft-cdn.top
-0.0.0.0 microsoft-cedar-technologies.click
 0.0.0.0 microsoft-certification.com
 0.0.0.0 microsoft-cloud-cli.com
 0.0.0.0 microsoft-co.uk
@@ -30492,11 +30485,8 @@
 0.0.0.0 microsoft-com.com
 0.0.0.0 microsoft-com.fr
 0.0.0.0 microsoft-communication.com
-0.0.0.0 microsoft-copilot-edge.top
 0.0.0.0 microsoft-corp.com
-0.0.0.0 microsoft-crm.cn
 0.0.0.0 microsoft-dateserver.com
-0.0.0.0 microsoft-defender.be
 0.0.0.0 microsoft-defender.com
 0.0.0.0 microsoft-desk.com
 0.0.0.0 microsoft-desktop.com
@@ -30510,7 +30500,6 @@
 0.0.0.0 microsoft-en.live
 0.0.0.0 microsoft-entra.net
 0.0.0.0 microsoft-entra.support
-0.0.0.0 microsoft-essentials.com
 0.0.0.0 microsoft-eu.fr
 0.0.0.0 microsoft-eu.org
 0.0.0.0 microsoft-excel-online.com
@@ -30530,18 +30519,12 @@
 0.0.0.0 microsoft-ia.com
 0.0.0.0 microsoft-info.org
 0.0.0.0 microsoft-intune.com
-0.0.0.0 microsoft-intune.win
 0.0.0.0 microsoft-island.com
 0.0.0.0 microsoft-key.ru
-0.0.0.0 microsoft-live-online.com
-0.0.0.0 microsoft-liveye.com
-0.0.0.0 microsoft-login-747ameli-metamask-secure.com.ph
 0.0.0.0 microsoft-login-samergo.com
 0.0.0.0 microsoft-login-secure.com
-0.0.0.0 microsoft-login.app
 0.0.0.0 microsoft-login.biz
 0.0.0.0 microsoft-login.cloud
-0.0.0.0 microsoft-login.dev
 0.0.0.0 microsoft-login.it
 0.0.0.0 microsoft-login.live
 0.0.0.0 microsoft-login.org
@@ -30573,7 +30556,6 @@
 0.0.0.0 microsoft-office365.site
 0.0.0.0 microsoft-office365.zip
 0.0.0.0 microsoft-officeauth.com
-0.0.0.0 microsoft-officeonline.com
 0.0.0.0 microsoft-offlce.com
 0.0.0.0 microsoft-ofifce.com
 0.0.0.0 microsoft-onedirve.com
@@ -30592,7 +30574,6 @@
 0.0.0.0 microsoft-onllne.com
 0.0.0.0 microsoft-onmicrosoft.com
 0.0.0.0 microsoft-onthehub.com
-0.0.0.0 microsoft-organizations.com
 0.0.0.0 microsoft-orgwly.vip
 0.0.0.0 microsoft-ost-to-pst.com
 0.0.0.0 microsoft-outlook-secure.com
@@ -30618,7 +30599,6 @@
 0.0.0.0 microsoft-se.com
 0.0.0.0 microsoft-se.us
 0.0.0.0 microsoft-seattle.com
-0.0.0.0 microsoft-secure-auth.com
 0.0.0.0 microsoft-secure.net
 0.0.0.0 microsoft-secure.org
 0.0.0.0 microsoft-security-update.com
@@ -30651,14 +30631,12 @@
 0.0.0.0 microsoft-support-center.com
 0.0.0.0 microsoft-support-training.com
 0.0.0.0 microsoft-support.ca
-0.0.0.0 microsoft-support.co
 0.0.0.0 microsoft-support.com
 0.0.0.0 microsoft-support.es
 0.0.0.0 microsoft-support.help
 0.0.0.0 microsoft-support.info
 0.0.0.0 microsoft-support.net
 0.0.0.0 microsoft-support.win
-0.0.0.0 microsoft-surface.ir
 0.0.0.0 microsoft-surface.ru
 0.0.0.0 microsoft-system.com
 0.0.0.0 microsoft-t.com
@@ -30676,13 +30654,10 @@
 0.0.0.0 microsoft-tems.com
 0.0.0.0 microsoft-titan.com
 0.0.0.0 microsoft-tools.com
-0.0.0.0 microsoft-tr.com
-0.0.0.0 microsoft-tr.xyz
 0.0.0.0 microsoft-tts-downloader.com
 0.0.0.0 microsoft-unofi.com
 0.0.0.0 microsoft-update-cdn.com
 0.0.0.0 microsoft-update.bid
-0.0.0.0 microsoft-update.ca
 0.0.0.0 microsoft-update.co
 0.0.0.0 microsoft-update.com
 0.0.0.0 microsoft-update.download
@@ -30705,7 +30680,6 @@
 0.0.0.0 microsoft-windows-defender.com
 0.0.0.0 microsoft-windows-support.com
 0.0.0.0 microsoft-windows-update.com
-0.0.0.0 microsoft-windows.cc
 0.0.0.0 microsoft-windows.xyz
 0.0.0.0 microsoft-winupdate.com
 0.0.0.0 microsoft-workspace.live
@@ -30750,7 +30724,6 @@
 0.0.0.0 office-1010-online.azurewebsites.net
 0.0.0.0 office365--microsoft.com
 0.0.0.0 office365-account.com
-0.0.0.0 office365-app.com
 0.0.0.0 office365-auth.com
 0.0.0.0 office365-authenticator.com
 0.0.0.0 office365-cloud.com
@@ -30765,7 +30738,6 @@
 0.0.0.0 office365-management.com
 0.0.0.0 office365-microsoft-online.com
 0.0.0.0 office365-microsoft.com
-0.0.0.0 office365-news.com
 0.0.0.0 office365-notifications.com
 0.0.0.0 office365-offer.com
 0.0.0.0 office365-outlook-microsoft.com
@@ -30780,12 +30752,10 @@
 0.0.0.0 office365-update.com
 0.0.0.0 office365-update.org
 0.0.0.0 office365-verifyonline.com
-0.0.0.0 office365.casa
 0.0.0.0 office365.cx
 0.0.0.0 office365.fit
 0.0.0.0 office365.homes
 0.0.0.0 office365.lol
-0.0.0.0 office365.nexus
 0.0.0.0 office365.su
 0.0.0.0 office365.website
 0.0.0.0 office365authboxfszazgqj0q1v8mgbfd4k9yrftvb11.azurewebsites.net
@@ -30856,25 +30826,17 @@
 0.0.0.0 www.faduciwup.z4.web.core.windows.net
 0.0.0.0 www.hennesseyllchabina677.blob.core.windows.net
 0.0.0.0 www.microsoft-careers.com
-0.0.0.0 www.microsoft-info.org
 0.0.0.0 www.microsoft-nav-upgrade.com
 0.0.0.0 www.microsoft-notifcation.com
-0.0.0.0 www.microsoft-ns1.com
-0.0.0.0 www.microsoft-pro.com
-0.0.0.0 www.microsoft-products.com
 0.0.0.0 www.microsoft-support.net
 0.0.0.0 www.microsoft-telemetry.at
 0.0.0.0 www.microsoft-update.name
 0.0.0.0 www.microsoft-update.support
-0.0.0.0 www.microsoft-us.com
 0.0.0.0 www.microsoft.tl
 0.0.0.0 www.msdnupdate.com
-0.0.0.0 www.msedge.store
-0.0.0.0 www.msn-analytics.com
 0.0.0.0 www.msn-health.com
 0.0.0.0 www.msn-microsoft.org
 0.0.0.0 www.office365-onedrive.com
-0.0.0.0 www.office365-update.com
 0.0.0.0 www.visualstudiofactory.com
 0.0.0.0 www.vmlpl.blob.core.windows.net
 0.0.0.0 www.zezevibo.z11.web.core.windows.net

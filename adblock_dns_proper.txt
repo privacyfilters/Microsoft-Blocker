@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/adblock_dns_proper.txt
 ! License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 01 December 2026 13:15:57 UTC
-! Version: 2.23.0
+! Last modified: 08 December 2026 05:00:42 UTC
+! Version: 2.24.1
 ! Syntax: Adblock
-! Number of entries: 16229
+! Number of entries: 16314
 !
 ! ! Custom Allow & Blocklist: windows update, defender, security, winget and vscode ! !
 ! Windows Update related Urls
@@ -13062,8 +13062,8 @@
 @@||steamcloud*.blob.core.windows.net^
 @@||steamugc*.blob.core.windows.net^
 @@||inkscape-windows.github.io^
-steamcloud*.blob.core.windows.net
-steamcloud*.cdn.akamai.steamstatic.com
+@@steamcloud*.blob.core.windows.net
+@@steamcloud*.cdn.akamai.steamstatic.com
 @@||steamcloudlrsuswest.blob.core.windows.net^
 @@||steamcloudsaopaulo.blob.core.windows.net^
 @@||steamcloudsweden.blob.core.windows.net^
@@ -13974,8 +13974,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||xpay-edgetipping-api-atm-prod.trafficmanager.net^
 ||xpay-edgetipping-gateway.centralus.cloudapp.azure.com^
 ! Edge telemetry
-||account.xbox.com.edgekey.net^
-||live.xbox.com.edgekey.net^
 ||msedge.api.cdn.microsoft.net^$important
 ||msedge.f.dl.delivery.mp.microsoft.com^$important
 ||msedge.f.tlu.dl.delivery.mp.microsoft.com^$important
@@ -13993,7 +13991,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com^$important
 ||nelreports.net^
 ||static-spartan-eus-s-msn-com.akamaized.net^
-||wildcard.xbox.com.edgekey.net^
 ||wus-streaming-video-rt-microsoft-com.akamaized.net^
 ! Bing search
 ||bing-int.com^
@@ -14027,8 +14024,11 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||ui.skype.akadns.net^
 ! Xbox
 ||account.xbox.com.akadns.net^
+||account.xbox.com.edgekey.net^
 ||live.xbox.com.akadns.net^
+||live.xbox.com.edgekey.net^
 ||notice.xbox.com.nsatc.net^
+||wildcard.xbox.com.edgekey.net^
 ||xbox.com^
 ||xbox.de^
 ||xbox.ipv6.microsoft.com^$important
@@ -14039,6 +14039,109 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||xboxlive.wns.windows.com^$important
 ||xboxrc.com^
 ||xboxservices.com^
+! Xbox telemetry
+||americas.int.systemingestion.sucu.xboxlive.com^$important
+||americas.prod.systemingestion.sucu.xboxlive.com^$important
+||americas.test.systemingestion.sucu.xboxlive.com^$important
+||arq.feedback.xbox.com^$important
+||beacons-origin.xboxlive.com^$important
+||beacons.xboxlive.com^$important
+||beaconsandactivity.xboxlive.com^$important
+||caq.feedback.xbox.com^$important
+||cdf-anon.gtm.xboxlive.com^$important
+||cdf-anon.xboxlive.com^$important
+||cdf-anon.xboxlive.com.edgekey.net^$important
+||cloudcollection-ssl.xboxlive.com^$important
+||clubanalytics.xboxlive.com^$important
+||compass-ssl.xboxlive.com^$important
+||crash.xboxlive.com^$important
+||data-origin.xbox.com^$important
+||data-origine.xbox.com^$important
+||data.xboxlive.com^$important
+||diagnostics.xboxlive.com^$important
+||errorreporting.xboxlive.com^$important
+||europe.int.systemingestion.sucu.xboxlive.com^$important
+||europe.prod.systemingestion.sucu.xboxlive.com^$important
+||europe.test.systemingestion.sucu.xboxlive.com^$important
+||events-origin.gtm.xboxlive.com^$important
+||events-ppe1u.xboxlive.com^$important
+||events.gtm.xboxlive.com^$important
+||events.xbox.com^$important
+||events.xboxlive.com^$important
+||events1.xboxlive.com^$important
+||events2.xboxlive.com^$important
+||events3.xboxlive.com^$important
+||events4.xboxlive.com^$important
+||events5.xboxlive.com^$important
+||feedback.xbox.com^$important
+||feedback.xboxlive.com^$important
+||forumanalytics.int2.xbox.com^$important
+||gameevents.gtm.xboxlive.com^$important
+||gameevents.xboxlive.com^$important
+||gameserverevents.gtm.xboxlive.com^$important
+||gameserverevents.xboxlive.com^$important
+||gaming-data-admin.xboxlive.com^$important
+||gaming-data-ssl.xboxlive.com^$important
+||gaming-data-sslk.xboxlive.com^$important
+||int.systemingestion.sucu.xboxlive.com^$important
+||marketingpreferences.dnet.xboxlive.com^$important
+||marketingpreferences.xboxlive.com^$important
+||metric.xbox.com^$important
+||metrics.xboxlive.com^$important
+||metrics1.xboxlive.com^$important
+||metrics2.xboxlive.com^$important
+||metrics3.xboxlive.com^$important
+||metrics4.xboxlive.com^$important
+||metrics5.xboxlive.com^$important
+||presenceevents.dnet.xboxlive.com^$important
+||presenceevents.xboxlive.com^$important
+||prod.systemingestion.sucu.xboxlive.com^$important
+||relying-party-encryption-events.xboxlive.com^$important
+||reporting.xboxlive.com^$important
+||reportingservices.xboxlive.com^$important
+||stats-2019.xboxlive.com^$important
+||stats-2020.xboxlive.com^$important
+||stats-2021.xboxlive.com^$important
+||stats-2022.xboxlive.com^$important
+||stats-2023.xboxlive.com^$important
+||stats.xboxlive.com^$important
+||survey.part.xbox.com^$important
+||survey.xbox.com^$important
+||survey.xboxlive.com^$important
+||surveys.xboxlive.com^$important
+||systemingestion.sucu.xboxlive.com^$important
+||telemetry.xboxlive.com^$important
+||telemetry1.xboxlive.com^$important
+||telemetry2.xboxlive.com^$important
+||telemetry3.xboxlive.com^$important
+||telemetry4.xboxlive.com^$important
+||telemetry5.xboxlive.com^$important
+||test.systemingestion.sucu.xboxlive.com^$important
+||usage.xboxlive.com^$important
+||www.clubprofile-partner.xboxlive.com^$important
+||www.events-ppe.gtm.xboxlive.com^$important
+||www.presenceevents-origin.gtm.xboxlive.com^$important
+||www.reportingservices.gtm.xboxlive.com^$important
+||www.reportingservices.xboxlive.com^$important
+||www.xb1ingestionv2.xboxlive.com^$important
+||xb1ingestion-next.xboxlive.com^$important
+||xb1ingestion-nextw.xboxlive.com^$important
+||xb1ingestion.dnet.xboxlive.com^$important
+||xb1ingestion.gtm.dnet.xboxlive.com^$important
+||xb1ingestion.gtm.xboxlive.com^$important
+||xb1ingestion.xboxlive.com^$important
+||xb1ingestionv2.dnet.xboxlive.com^$important
+||xb1ingestionv2.gtm.xboxlive.com^$important
+||xb1ingestionv2.xboxlive.com^$important
+||xb1ingestionv2g.xboxlive.com^$important
+||xbgm-event.dnet.xboxlive.com^$important
+||xbgm-event.gtm.dnet.xboxlive.com^$important
+||xbgm-event.gtm.xboxlive.com^$important
+||xbgm-event.xboxlive.com^$important
+||xboxdata.xboxlive.com^$important
+||xboxexperiencesprod.experimentation.xboxlive.com^$important
+||xfocusrealtimeingestion-next.xboxlive.com^$important
+||xfocusrealtimeingestion.xboxlive.com^$important
 ! ! Blocklist ! ! Wildcard rules
 ||*microsoft*.com*^
 ||*msedge.net^
@@ -14058,12 +14161,13 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||onedscolprd*.*.cloudapp.azure.com^
 ||prod-agic-*-*.*.cloudapp.azure.com^
 ||prod-atm-*-*.trafficmanager.net^
+||xpay*.azureedge.net^
+! ! Blocklist ! ! Xbox blanket wildcards (hardline variants only)
 ||xbox-mbr*.akadns.net^
 ||xbox-mbr*.akamaized.net^
 ||xbox-mbr*.xboxlive.com*^
 ||xboxlive.*^
 ||xboxlive.com*^
-||xpay*.azureedge.net^
 ! Advertising and external domains
 ||ad.linkedin.com^$important
 ||adnxs-simple.com^
@@ -16049,10 +16153,8 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||login.microsoft-office.live^
 ||mailcurrentlylogin.z20.web.core.windows.net^
 ||microsoft-0r.github.io^
-||microsoft-365-user-auth-2-access-private-files.live^
 ||microsoft-365.cloud^
 ||microsoft-365.fr^
-||microsoft-365.id^
 ||microsoft-365.net^
 ||microsoft-365.network^
 ||microsoft-africa.org^
@@ -16065,13 +16167,9 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-cdn.cc^
 ||microsoft-cdn.org^
 ||microsoft-cdn.top^
-||microsoft-cedar-technologies.click^
 ||microsoft-co.uk^
 ||microsoft-com.cc^
 ||microsoft-com.fr^
-||microsoft-copilot-edge.top^
-||microsoft-crm.cn^
-||microsoft-defender.be^
 ||microsoft-dns.top^
 ||microsoft-en.live^
 ||microsoft-entra.net^
@@ -16085,12 +16183,9 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-google.top^
 ||microsoft-help.cc^
 ||microsoft-info.org^
-||microsoft-intune.win^
 ||microsoft-key.ru^
-||microsoft-login.app^
 ||microsoft-login.biz^
 ||microsoft-login.cloud^
-||microsoft-login.dev^
 ||microsoft-login.it^
 ||microsoft-login.live^
 ||microsoft-login.org^
@@ -16138,13 +16233,11 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-store.co^
 ||microsoft-storeupdater.top^
 ||microsoft-support.ca^
-||microsoft-support.co^
 ||microsoft-support.es^
 ||microsoft-support.help^
 ||microsoft-support.info^
 ||microsoft-support.net^
 ||microsoft-support.win^
-||microsoft-surface.ir^
 ||microsoft-surface.ru^
 ||microsoft-target.xyz^
 ||microsoft-teams-co.in^
@@ -16154,9 +16247,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-teams.sbs^
 ||microsoft-telemetry.at^
 ||microsoft-telemetry.cc^
-||microsoft-tr.xyz^
 ||microsoft-update.bid^
-||microsoft-update.ca^
 ||microsoft-update.co^
 ||microsoft-update.download^
 ||microsoft-update.name^
@@ -16168,7 +16259,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||microsoft-verification.info^
 ||microsoft-verify.live^
 ||microsoft-windows-alert.info^
-||microsoft-windows.cc^
 ||microsoft-windows.xyz^
 ||microsoft-workspace.live^
 ||microsoft.berlin^
@@ -16202,7 +16292,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||nbtbankcomtest.z20.web.core.windows.net^
 ||office-1010-online.azurewebsites.net^
 ||office365-account.com^
-||office365-app.com^
 ||office365-auth.com^
 ||office365-authenticator.com^
 ||office365-cloud.com^
@@ -16215,7 +16304,6 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||office365-loginverify.com^
 ||office365-mail.com^
 ||office365-management.com^
-||office365-news.com^
 ||office365-notifications.com^
 ||office365-offer.com^
 ||office365-outlook.com^
@@ -16229,12 +16317,10 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||office365-update.com^
 ||office365-update.org^
 ||office365-verifyonline.com^
-||office365.casa^
 ||office365.cx^
 ||office365.fit^
 ||office365.homes^
 ||office365.lol^
-||office365.nexus^
 ||office365.su^
 ||office365.website^
 ||office365authboxfszazgqj0q1v8mgbfd4k9yrftvb11.azurewebsites.net^
@@ -16250,6 +16336,7 @@ steamcloud*.cdn.akamai.steamstatic.com
 ||retunanet.z27.web.core.windows.net^
 ||rubarodav.z1.web.core.windows.net^
 ||sanilbank.azurefd.net^
+||signin.microsoft-defender.be^
 ||skx7ny4u92mqdtb3esieng-dyexeyh3gvebbhdv.z03.azurefd.net^
 ||sucursalgytport.z44.web.core.windows.net^
 ||sumalegapa.z16.web.core.windows.net^
