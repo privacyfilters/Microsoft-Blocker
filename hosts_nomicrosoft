@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/hosts_nomicrosoft
 # License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 13 December 2026 08:44:29 UTC
-# Version: 2.25.0
+# Last modified: 13 December 2026 10:16:25 UTC
+# Version: 2.26.0
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 50931
+# Number of entries: 50939
 #
 # # Custom Allow & Blocklist # #
 0.0.0.0 000001-1y.l.windowsupdate.com
@@ -13181,28 +13181,35 @@
 #0.0.0.0 steamclouduseast2.blob.core.windows.net
 #0.0.0.0 usercontent.microsoft
 # # GitHub services
-#0.0.0.0 ai.azure.com
-#0.0.0.0 api.catalog.azureml.ms
-#0.0.0.0 api.individual.githubcopilot.com
+#0.0.0.0 api.github.com
 #0.0.0.0 api.mcp.github.com
 #0.0.0.0 app.github.dev
-#0.0.0.0 business.githubcopilot.com
+#0.0.0.0 avatars.githubusercontent.com
+#0.0.0.0 camo.githubusercontent.com
+#0.0.0.0 codeload.github.com
 #0.0.0.0 copilot-proxy.githubusercontent.com
-#0.0.0.0 enterprise.githubcopilot.com
 #0.0.0.0 ghcr.io
+#0.0.0.0 gist.github.com
+#0.0.0.0 gist.githubusercontent.com
+#0.0.0.0 github.com
 #0.0.0.0 github.dev
-#0.0.0.0 githubcopilot.com
+#0.0.0.0 github.githubassets.com
 #0.0.0.0 glb-db52c2cf8be544.github.com
-#0.0.0.0 individual.githubcopilot.com
 #0.0.0.0 maven.pkg.github.com
 #0.0.0.0 mavenregistryv2prod.blob.core.windows.net
+#0.0.0.0 media.githubusercontent.com
 #0.0.0.0 npm.pkg.github.com
 #0.0.0.0 npmregistryv2prod.blob.core.windows.net
 #0.0.0.0 nuget.pkg.github.com
 #0.0.0.0 nugetregistryv2prod.blob.core.windows.net
-#0.0.0.0 origin-tracker.githubusercontent.com
+#0.0.0.0 objects.githubusercontent.com
+#0.0.0.0 pkg.github.com
+#0.0.0.0 private-user-images.githubusercontent.com
+#0.0.0.0 raw.githubusercontent.com
+#0.0.0.0 release-assets.githubusercontent.com
 #0.0.0.0 rubygems.pkg.github.com
 #0.0.0.0 rubygemsregistryv2prod.blob.core.windows.net
+#0.0.0.0 user-images.githubusercontent.com
 # # Minecraft
 0.0.0.0 authorization.franchise.minecraft-services.net
 0.0.0.0 bedrock.frontend.realms.minecraft-services.net
@@ -21127,6 +21134,13 @@
 0.0.0.0 copilot-reports.github.com
 0.0.0.0 copilot-telemetry-service.githubusercontent.com
 0.0.0.0 copilot-telemetry.githubusercontent.com
+0.0.0.0 origin-tracker.githubusercontent.com
+# # GitHub Copilot (blocked in No-Microsoft)
+0.0.0.0 api.individual.githubcopilot.com
+0.0.0.0 business.githubcopilot.com
+0.0.0.0 enterprise.githubcopilot.com
+0.0.0.0 githubcopilot.com
+0.0.0.0 individual.githubcopilot.com
 # # Subsidiary telemetry and tracking
 0.0.0.0 adtrack.king.com
 0.0.0.0 ams-tracking.king.com
@@ -39016,6 +39030,8 @@
 0.0.0.0 afdxtest.z01.azurefd.net
 0.0.0.0 agzar24tppw.activedirectory-edog.windowsazure.com
 0.0.0.0 ah1nqyy17q.activedirectory-edog.windowsazure.com
+0.0.0.0 ai.azure.com
+0.0.0.0 api.catalog.azureml.ms
 0.0.0.0 api.powerbi.com
 0.0.0.0 api.privatelink.monitor.azure.com
 0.0.0.0 apim-int.azure.microsoft.com

@@ -6,7 +6,7 @@ Microsoft Blocker is a collection of filters for blocking Microsoft services, te
 
 There are three versions, depending on how much Microsoft functionality you want to keep:
 
-* 🟢 **[Lite](#filter-lite)**: less aggressive, keeps some Microsoft services working
+* 🟢 **[Lite](#filter-lite)**: less aggressive, keeps many Microsoft services working
 * 🟠 **[Proper](#filter-proper)**: stronger blocking while keeping essential Windows functionality
 * 🔴 **[No Microsoft](#filter-no-microsoft)**: strict blocking for users who want to avoid Microsoft as much as possible
 
@@ -33,14 +33,15 @@ These filters work best with **network-wide DNS blockers** (AdGuard Home, Pi-hol
 > **To restore service functionality, allowlist the required hosts in your DNS
 > (AdGuard Home, Pi-hole, etc.) or use a less aggressive variant:**
 >
-> | Variant | Windows Update | Defender | M365/Office | Edge/Store |
-> |---------|----------------|----------|-------------|------------|
-> | 🟢 **Lite** | ✅ Allowed | ✅ Allowed | ✅ Allowed | ✅ Allowed |
-> | 🟠 **Proper** | ✅ Allowed | ✅ Allowed | ✅ Allowed | ❌ Blocked |
-> | 🔴 **No Microsoft** | ❌ Blocked | ❌ Blocked | ❌ Blocked | ❌ Blocked |
+> | Variant | Windows Update | Defender | M365 / Office | Edge / Store | Xbox services | Telemetry, ads, tracking |
+> |---------|----------------|----------|---------------|--------------|---------------|-------------------------|
+> | 🟢 **Lite** | ✅ Allowed | ✅ Allowed | ✅ Allowed | ✅ Allowed | ✅ Allowed | ❌ Blocked |
+> | 🟠 **Proper** | ✅ Allowed | ✅ Allowed | ❌ Blocked | ❌ Blocked | ❌ Blocked | ❌ Blocked |
+> | 🔴 **No Microsoft** | ❌ Blocked | ❌ Blocked | ❌ Blocked | ❌ Blocked | ❌ Blocked | ❌ Blocked |
 >
->
-> (Third-party services on shared Azure infrastructure are **not** blocked.)
+> M365 / Office includes OneDrive, OneNote and Teams. GitHub and third-party
+> services on shared Azure infrastructure (e.g. Steam Cloud Sync) are allowed
+> in every variant; Xbox *telemetry* is blocked even in Lite.
 
 ---
 
@@ -60,7 +61,7 @@ These filters work best with **network-wide DNS blockers** (AdGuard Home, Pi-hol
 
 | Version | Blocking | Best for |
 | ------- | -------- | -------- |
-| 🟢 **[Lite](#filter-lite)** | Light | Keeping Outlook, Office, OneDrive, Teams and similar services working |
+| 🟢 **[Lite](#filter-lite)** | Light | Keeping Outlook, Office, OneDrive, Teams, Xbox and many similar services working |
 | 🟠 **[Proper](#filter-proper)** | Strong | A functional Windows install with updates, with most other Microsoft connections blocked |
 | 🔴 **[No Microsoft](#filter-no-microsoft)** | Strictest | People who don't want any Microsoft connections on their network |
 
@@ -78,9 +79,11 @@ Lite blocks many Microsoft service, telemetry and tracking domains while allowin
 * OneDrive
 * OneNote
 * Teams
+* Microsoft Store
 * Microsoft Edge Extension Store
 * Xbox services (Xbox Live sign-in, profiles, achievements, game stats, matchmaking, etc.)
 * External services on shared infrastructure (e.g. Steam Cloud Sync)
+* Windows ISO downloads from [Massgrave.dev](https://massgrave.dev/genuine-installation-media)
 * Some other Microsoft online services
 * Things that are allowed in Proper version
 
@@ -127,7 +130,7 @@ No Microsoft is for users who simply don't want Microsoft-related connections on
 
 **Allowed services:**
 
-* GitHub and githubusercontent
+* GitHub service domains
 * External services on shared infrastructure (e.g. Steam Cloud Sync)
 * Some Azure-related domains that many external services depend on
 
@@ -156,7 +159,7 @@ Less aggressive version. Recommended if you still need Microsoft services such a
 
 ### ✅ Whitelist
 
-For tools where you have to allow domains manually (like Adblock-lean, and likely other tools using the plain Domains format such as Pi-hole and OPNsense), use this list. It contains the domains the Lite version keeps unblocked: Windows Update, Defender, Winget, VSCode, .NET, LinkedIn, Minecraft, and external services like Steam Cloud Sync and GitHub. The file is generated from the same allow categories as the filter lists above, so any future whitelist addition is picked up automatically:
+For tools where you have to allow domains manually (like Adblock-lean, and likely other tools using the plain Domains format such as Pi-hole and OPNsense), use this list. It contains the domains the Lite version keeps unblocked: Windows Update, Defender, Microsoft Store, Office/Outlook, OneDrive, OneNote, Teams, Xbox services, the Edge extension store, Winget, VS Code, .NET, LinkedIn, Minecraft, Microsoft subsidiaries, Massgrave ISO mirrors, and external services like Steam Cloud Sync and GitHub. The file is generated from the same allow categories as the filter lists above, so any future whitelist addition is picked up automatically:
 
 * [Codeberg](https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/whitelist_domains_lite.txt)
 * [GitHub](https://raw.githubusercontent.com/privacyfilters/Microsoft-Blocker/main/whitelist_domains_lite.txt)
@@ -182,7 +185,7 @@ Stronger blocking while keeping selected Windows functionality working. Allows W
 
 ### ✅ Whitelist
 
-For tools where you have to allow domains manually (like Adblock-lean, and likely other tools using the plain Domains format such as Pi-hole and OPNsense), use this list. It contains the domains the Proper version keeps unblocked: Windows Update, Defender, Winget, VSCode, .NET, LinkedIn, Minecraft, and external services like Steam Cloud Sync and GitHub. The file is generated from the same allow categories as the filter lists above, so any future whitelist addition is picked up automatically:
+For tools where you have to allow domains manually (like Adblock-lean, and likely other tools using the plain Domains format such as Pi-hole and OPNsense), use this list. It contains the domains the Proper version keeps unblocked: Windows Update, Defender, Winget, VS Code, .NET, LinkedIn, Minecraft, Microsoft subsidiaries (King, Yammer), miscellaneous allowed services, Massgrave ISO mirrors, and external services like Steam Cloud Sync and GitHub. The file is generated from the same allow categories as the filter lists above, so any future whitelist addition is picked up automatically:
 
 * [Codeberg](https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/whitelist_domains_proper.txt)
 * [GitHub](https://raw.githubusercontent.com/privacyfilters/Microsoft-Blocker/main/whitelist_domains_proper.txt)
