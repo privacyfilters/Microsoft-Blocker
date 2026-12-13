@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/adblock_dns_proper.txt
 ! License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 08 December 2026 05:00:42 UTC
-! Version: 2.24.1
+! Last modified: 13 December 2026 08:44:28 UTC
+! Version: 2.25.0
 ! Syntax: Adblock
-! Number of entries: 16314
+! Number of entries: 16343
 !
 ! ! Custom Allow & Blocklist: windows update, defender, security, winget and vscode ! !
 ! Windows Update related Urls
@@ -4059,6 +4059,7 @@
 @@||glsauth.outlook.office.com^
 @@||go.microsoft.com.edgekey.net^
 @@||gov.oauth.office.com^
+@@||gov.teams.microsoft.us^
 @@||grain.outlook.com^
 @@||graphconnectorservice-tdf.outlook.com^
 @@||graphconnectorservice.outlook.com^
@@ -4287,6 +4288,7 @@
 @@||informationprotectionkeyvault.gcc.outlook.com^
 @@||informationprotectionkeyvault.outlook.com^
 @@||informationprotectionkeyvault.protection.outlook.com^
+@@||infra.windows365.microsoft.us^
 @@||ingestiongls.auth.protection.office.com^
 @@||ins0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com^
 @@||insiderrisk.protection.outlook.com^
@@ -4583,6 +4585,7 @@
 @@||mi.svcs.teams.office.com^
 @@||microsoft-azure.com^
 @@||microsoftactivityfeedservice.outlook.com^
+@@||microsoftaik.azure.net^
 @@||microsoftforms.outlook.com^
 @@||microsoftnewsfeed.outlook.com^
 @@||microsoftnewsfeedint.outlook.com^
@@ -7258,20 +7261,25 @@
 ! windows defender and security
 @@||ars.smartscreen.microsoft.com^
 @@||asia.smartscreen-prod.microsoft.com^
+@@||australia.x.cp.wd.microsoft.com^
 @@||bf.smartscreen.microsoft.com^
 @@||brazil.smartscreen-prod.microsoft.com^
+@@||cdn.x.cp.wd.microsoft.com^
 @@||crl.microsoft.com^
 @@||definitionupdates.microsoft.com^
 @@||definitionupdates.microsoft.com.edgekey.net^
 @@||endpoint.security.microsoft.com^
 @@||europe.smartscreen-prod.microsoft.com^
+@@||europe.x.cp.wd.microsoft.com^
 @@||mscrl.microsoft.com^
 @@||ocs.microsoft.com^
 @@||ocsp.microsoft.com^
 @@||oneocsp.microsoft.com^
 @@||smartscreen.microsoft.com^
 @@||unitedkingdom.smartscreen-prod.microsoft.com^
+@@||unitedkingdom.x.cp.wd.microsoft.com^
 @@||unitedstates.smartscreen-prod.microsoft.com^
+@@||unitedstates.x.cp.wd.microsoft.com^
 @@||urs.microsoft.com*^
 @@||urs.smartscreen.microsoft.com^
 @@||w.apprep.smartscreen.microsoft.com^
@@ -7293,6 +7301,7 @@
 @@||winatp-gw-weu.microsoft.com^
 @@||winatp-gw-weu3.microsoft.com^
 @@||www.microsoft.com^
+@@||x.cp.wd.microsoft.com^
 ! Microsoft Store
 ||afd-bxxea57natk6k-b3arhwd4gve9dac0.b02.azurefd.net^
 ||blob.dz6prdstr08a.store.core.windows.net^
@@ -13062,6 +13071,8 @@
 @@||steamcloud*.blob.core.windows.net^
 @@||steamugc*.blob.core.windows.net^
 @@||inkscape-windows.github.io^
+@@||mx.microsoft^
+@@||static.microsoft^
 @@steamcloud*.blob.core.windows.net
 @@steamcloud*.cdn.akamai.steamstatic.com
 @@||steamcloudlrsuswest.blob.core.windows.net^
@@ -13069,6 +13080,7 @@
 @@||steamcloudsweden.blob.core.windows.net^
 @@||steamcloudtoronto2.blob.core.windows.net^
 @@||steamclouduseast2.blob.core.windows.net^
+@@||usercontent.microsoft^
 ! GitHub services
 @@||ai.azure.com^
 @@||api.catalog.azureml.ms^
@@ -13178,6 +13190,7 @@
 ||aad.admin.cloud.microsoft^$important
 ||agent.admin.cloud.microsoft^$important
 ||amsweb.trafficmanager.net^
+||analysis.windows.net^
 ||apc.custodianservice.ediscovery.svc.cloud.microsoft^$important
 ||apc.dsi.svc.cloud.microsoft^$important
 ||apc.dsiservice.dsi.svc.cloud.microsoft^$important
@@ -13219,6 +13232,8 @@
 ||css.cprod.officeshell.svc.cloud.microsoft^$important
 ||csw.wcss.wwprod.officeshell.svc.cloud.microsoft^$important
 ||cus.op.wwprod.officeshell.svc.cloud.microsoft^$important
+||datamart.pbidedicated.microsoft.com^
+||datawarehouse.pbidedicated.microsoft.com^
 ||eas.op.cprod.officeshell.svc.cloud.microsoft^$important
 ||eau.admin.cloud.microsoft^$important
 ||eau.vmss.prod.m365.admin.cloud.microsoft^$important
@@ -13326,8 +13341,10 @@
 ||nsz.wcss.wwprod.officeshell.svc.cloud.microsoft^$important
 ||odc.officeapps.live.com^
 ||officehomeblobs.blob.core.windows.net^
+||pbidedicated.windows.net*^
 ||phonefactor.net^
 ||policyretrieverservice.cps.svc.cloud.microsoft^$important
+||powerquery.microsoft.com^
 ||prod.help.svc.cloud.microsoft^$important
 ||proxyservice.ediscovery.svc.cloud.microsoft^$important
 ||scu.ss.wwprodprv.officeshell.svc.cloud.microsoft^$important
@@ -13577,8 +13594,12 @@
 ||skydrive.wns.windows.com^$important
 ! Teams service endpoints
 ||api-aps-teams.trafficmanager.net^
-||installer.teams.static.microsoft^
+||ecs.gov.teams.microsoft.us^$important
+||installer.teams.static.microsoft^$important
 ||lync.com^
+||msocdn.com^
+||mstaadsync.gov.teams.microsoft.us^$important
+||outlookmobile.com^
 ||teams.microsoftonline.cn^
 ! Windows telemetry
 ||1oavsblobprodcus350.blob.core.windows.net^
@@ -13751,7 +13772,6 @@
 ! Office telemetry
 ||attachment.outlook.office.net^$important
 ||attachment.outlook.officeppe.net^
-||blobs.officehome.msocdn.com^
 ||devboxcert.documentanalyticsgriffinprocessor.outlook.com^$important
 ||devboxcert.hbeattowatchedeventaggregationcompleter.outlook.com^$important
 ||eatkeyvaultmonitoringalerts.prdtrs01.prod.outlook.com^$important
@@ -13787,7 +13807,6 @@
 ||office365.com^
 ||office365.us^
 ||officecdn-microsoft-com.akamaized.net^
-||officeconfig.msocdn.com^
 ||officelivecontent.com^
 ||officeonline.com^
 ||officepersonalization-userlifecycle.outlook.com^$important
@@ -13818,7 +13837,6 @@
 ||tdf.graphanalytics.outlook.com^$important
 ||writinganalytics-int.outlook.com^$important
 ||writinganalytics.outlook.com^$important
-||wusofficehome.msocdn.com^
 ||www.outlook.com^$important
 ! Azure telemetry
 ||a1-ws-analytics-pr.azurewebsites.net^
@@ -13880,6 +13898,7 @@
 ||cookiemon-analytics.azurewebsites.net^
 ||copilot-copilot-msft-com.trafficmanager.net^
 ||copilotpromptlibrary-ccm-prod-b5bxarg0bca5hngp.z01.azurefd.net^
+||dataplane.diagnosticservices.azure.com^
 ||dev.applicationinsights.io^
 ||devicie-fde-prod-aue-telemetry-azc9fyg7ejhydddm.z01.azurefd.net^
 ||df-prod-analytics.azurewebsites.net^
@@ -13927,6 +13946,10 @@
 ||ods-diagnostics-eudb-epb9aghjaug7adcz.z01.azurefd.net^
 ||ods-diagnostics-sdf-eqgzhdgdh2hzc3bf.z01.azurefd.net^
 ||ods-logging-eudb-gqgjbmgga8fjhkgp.z01.azurefd.net^
+||ods.opinsights.azure.com^
+||ods.opinsights.azure.us^
+||oms.opinsights.azure.com^
+||oms.opinsights.azure.us^
 ||onecs-live.azureedge.net^
 ||owassets.azureedge.net^
 ||pf-loyalty-tracking-events-function-production.azurewebsites.net^
@@ -13993,7 +14016,7 @@
 ||static-spartan-eus-s-msn-com.akamaized.net^
 ||wus-streaming-video-rt-microsoft-com.akamaized.net^
 ! Bing search
-||bing-int.com^
+||bing-int.com*^
 ||bing.ai^
 ||bing.net^
 ||bingapis.com^
@@ -14025,9 +14048,15 @@
 ! Xbox
 ||account.xbox.com.akadns.net^
 ||account.xbox.com.edgekey.net^
+||data-vef.xboxlive.com^
+||experimentation.xboxlive.com^
+||gameservices.xboxlive.com^
+||gssv-auth-strs.xboxlive.com^
+||licensing.commerce.microsoft.com^
 ||live.xbox.com.akadns.net^
 ||live.xbox.com.edgekey.net^
 ||notice.xbox.com.nsatc.net^
+||ui.xboxlive.com^
 ||wildcard.xbox.com.edgekey.net^
 ||xbox.com^
 ||xbox.de^
@@ -14038,7 +14067,9 @@
 ||xboxcanada.ca^
 ||xboxlive.wns.windows.com^$important
 ||xboxrc.com^
-||xboxservices.com^
+||xboxservices.com*^
+||xoobe.xboxlive.com^
+||zto.dds.microsoft.com^
 ! Xbox telemetry
 ||americas.int.systemingestion.sucu.xboxlive.com^$important
 ||americas.prod.systemingestion.sucu.xboxlive.com^$important
@@ -14544,6 +14575,7 @@
 ||data.prod.linkedin.com^$important
 ||data.stg.linkedin.com^$important
 ||data.trafficmanager.net^
+||dc.services.visualstudio.com^$important
 ||devicemetadataservice.prod.trafficmanager.net^
 ||dfsre-monitoring.corp.linkedin.com^$important
 ||diagnostics.outlook.com^$important
@@ -14661,7 +14693,6 @@
 ||ppc-excel-telemetry.wac.trafficmanager.net^
 ||ppc-powerpoint-telemetry.wac.trafficmanager.net^
 ||ppc-word-telemetry.wac.trafficmanager.net^
-||prod-collecticon.outlookmobile.com^
 ||rdm-trafficmanager-ticketscenter-metrics.trafficmanager.net^
 ||rum1.perf.linkedin.com^$important
 ||rum10.perf.linkedin.com^$important
@@ -14829,7 +14860,7 @@
 ||aida.visualstudio.com^$important
 ||aigs1.aisvc.visualstudio.com^$important
 ||aigs61.aisvc.visualstudio.com^$important
-||aiinfrastructure.static.microsoft^
+||aiinfrastructure.static.microsoft^$important
 ||aim.visualstudio.com^$important
 ||aimso.visualstudio.com^$important
 ||ak47.visualstudio.com^$important
@@ -15714,7 +15745,7 @@
 ||microsoft.ua^
 ||microsoft.ug^
 ||microsoft.uk^
-||microsoft.us^
+||microsoft.us*^
 ||microsoft.uz^
 ||microsoft.vc^
 ||microsoft.vn^
@@ -15831,7 +15862,6 @@
 ||preview.nuget.org^$important
 ||prod-client-logs.trafficmanager.net^
 ||prod.almsearch.visualstudio.com^$important
-||prod.msocdn.com^
 ||proyectos.visualstudio.com^$important
 ||q10storage.blob.core.windows.net^
 ||qiuqiu0911.visualstudio.com^$important
@@ -15843,9 +15873,9 @@
 ||reed.visualstudio.com^$important
 ||relevantautomation.visualstudio.com^$important
 ||rentals.visualstudio.com^$important
-||res-4.public.onecdn.static.microsoft^
-||res.df.onecdn.static.microsoft^
-||res.public.onecdn.static.microsoft^
+||res-4.public.onecdn.static.microsoft^$important
+||res.df.onecdn.static.microsoft^$important
+||res.public.onecdn.static.microsoft^$important
 ||rewardsprod.trafficmanager.net^
 ||richnav.vsengsaas.visualstudio.com^$important
 ||ris-prod.trafficmanager.net^
@@ -15873,7 +15903,6 @@
 ||settingsfd-geo.trafficmanager.net^
 ||settingsfd-ppe.trafficmanager.net^
 ||settingsfd-sandbox.trafficmanager.net^
-||shellprod.msocdn.com^
 ||simpletest.visualstudio.com^$important
 ||sinedied.visualstudio.com^$important
 ||sinope.visualstudio.com^$important
@@ -16080,7 +16109,7 @@
 ||windowupdate.org^
 ||windwosphone.com^
 ||winupdate.org^
-||wise-backup.public.onecdn.static.microsoft^
+||wise-backup.public.onecdn.static.microsoft^$important
 ||workfromhome.visualstudio.com^$important
 ||wureporting.prod.dcat.dsp.trafficmanager.net^
 ||ww.nuget.org^$important

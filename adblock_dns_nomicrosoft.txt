@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/adblock_dns_nomicrosoft.txt
 ! License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 08 December 2026 05:00:42 UTC
-! Version: 2.24.1
+! Last modified: 13 December 2026 08:44:28 UTC
+! Version: 2.25.0
 ! Syntax: Adblock
-! Number of entries: 2264
+! Number of entries: 2271
 !
 !!! Wildcard rules !!!
 ||*microsoft*.com*^
@@ -55,6 +55,7 @@
 ||edgestorewebpme-d2hnhfgbgnfmfuha.z01.azurefd.net^
 ! Office 365 services
 ||amsweb.trafficmanager.net^
+||analysis.windows.net^
 ||cloud.microsoft*^
 ||enterpriseregistration.windows.net*^
 ||fe-by01p-msa.trafficmanager.net^
@@ -65,6 +66,7 @@
 ||msauth.net*^
 ||msftauth.net*^
 ||officehomeblobs.blob.core.windows.net^
+||pbidedicated.windows.net*^
 ||phonefactor.net^
 ||sharepoint.com*^
 ||sharepointonline.com*^
@@ -252,9 +254,11 @@
 ||skydrive.com^
 ! Teams service endpoints
 ||api-aps-teams.trafficmanager.net^
-||installer.teams.static.microsoft^
+||installer.teams.static.microsoft^$important
 ||lync.com^
 ||microsoftteams.com^
+||msocdn.com*^
+||outlookmobile.com*^
 ||teams.microsoftonline.cn^
 ! Windows telemetry
 ||1oavsblobprodcus350.blob.core.windows.net^
@@ -462,7 +466,6 @@
 ! Office telemetry
 ||appsforoffice.microsoft.com.edgekey.net^
 ||attachment.outlook.officeppe.net^
-||blobs.officehome.msocdn.com^
 ||ecs-office.s-0005.dual-s-msedge.net^
 ||measure.office.com.akamaized.net*^
 ||measure.office.net.edgesuite.net*^
@@ -478,7 +481,6 @@
 ||office365.com*^
 ||office365.us*^
 ||officecdn-microsoft-com.akamaized.net^
-||officeconfig.msocdn.com^
 ||officelivecontent.com^
 ||officeonline.com^
 ||outlook-1.cdn.office.net-c.edgekey.net.globalredir.akadns.net^
@@ -491,7 +493,6 @@
 ||prod-setupoffice.omexexternallfb.office.net.akadns.net^
 ||r4.res.office365.com.edgekey.net^
 ||sharepoint-df.com*^
-||wusofficehome.msocdn.com^
 ! Azure telemetry
 ||a1-ws-analytics-pr.azurewebsites.net^
 ||a2-ws-analytics-pr.azurewebsites.net^
@@ -552,6 +553,7 @@
 ||cookiemon-analytics.azurewebsites.net^
 ||copilot-copilot-msft-com.trafficmanager.net^
 ||copilotpromptlibrary-ccm-prod-b5bxarg0bca5hngp.z01.azurefd.net^
+||dataplane.diagnosticservices.azure.com^
 ||dev.applicationinsights.io^
 ||devicie-fde-prod-aue-telemetry-azc9fyg7ejhydddm.z01.azurefd.net^
 ||df-prod-analytics.azurewebsites.net^
@@ -609,6 +611,10 @@
 ||ods-diagnostics-eudb-epb9aghjaug7adcz.z01.azurefd.net^
 ||ods-diagnostics-sdf-eqgzhdgdh2hzc3bf.z01.azurefd.net^
 ||ods-logging-eudb-gqgjbmgga8fjhkgp.z01.azurefd.net^
+||ods.opinsights.azure.com^
+||ods.opinsights.azure.us^
+||oms.opinsights.azure.com^
+||oms.opinsights.azure.us^
 ||onecs-live.azureedge.net^
 ||owassets.azureedge.net^
 ||pf-loyalty-tracking-events-function-production.azurewebsites.net^
@@ -1203,7 +1209,6 @@
 ||ppc-excel-telemetry.wac.trafficmanager.net^
 ||ppc-powerpoint-telemetry.wac.trafficmanager.net^
 ||ppc-word-telemetry.wac.trafficmanager.net^
-||prod-collecticon.outlookmobile.com^
 ||rdm-trafficmanager-ticketscenter-metrics.trafficmanager.net^
 ||self-events-data.trafficmanager.net^
 ||ssp-prod-traffic-mgr-adq-beacon-eastus.trafficmanager.net^
@@ -1253,11 +1258,12 @@
 ||go.microsoft.com.edgekey.net^
 ||hotmail.com*^
 ||microsoft-azure.com^
+||microsoftaik.azure.net^
 ||msft.azure.com^
 ||msftconnecttest.com*^
 ||msftncsi.com*^
 ||od.linkedin.edgesuite.net^
-||otelrules.svc.static.microsoft^
+||otelrules.svc.static.microsoft^$important
 ||outlook.com*^
 ||sls.update.microsoft.com.nsatc.net^
 ||statsfe.update.microsoft.com.nsatc.net^
@@ -1307,6 +1313,8 @@
 @@||steamcloud*.blob.core.windows.net^
 @@||steamugc*.blob.core.windows.net^
 @@||inkscape-windows.github.io^
+@@||mx.microsoft^
+@@||static.microsoft^
 @@steamcloud*.blob.core.windows.net
 @@steamcloud*.cdn.akamai.steamstatic.com
 @@||steamcloudlrsuswest.blob.core.windows.net^
@@ -1314,6 +1322,7 @@
 @@||steamcloudsweden.blob.core.windows.net^
 @@||steamcloudtoronto2.blob.core.windows.net^
 @@||steamclouduseast2.blob.core.windows.net^
+@@||usercontent.microsoft^
 ! GitHub services
 @@||ai.azure.com^
 @@||api.catalog.azureml.ms^
@@ -1364,7 +1373,7 @@
 ||adl.windows.com.edgesuite.net^
 ||admixercreatives.blob.core.windows.net^
 ||agps-location-livenet.trafficmanager.net^
-||aiinfrastructure.static.microsoft^
+||aiinfrastructure.static.microsoft^$important
 ||analytics-eval.neuron.teams.core.microsoft^
 ||api.aadrm.cn^
 ||api.aadrm.de^
@@ -1776,12 +1785,11 @@
 ||pocketfullqa.blob.core.windows.net^
 ||powerpoints.online^
 ||prod-client-logs.trafficmanager.net^
-||prod.msocdn.com^
 ||q10storage.blob.core.windows.net^
 ||r.msftstatic.com^
-||res-4.public.onecdn.static.microsoft^
-||res.df.onecdn.static.microsoft^
-||res.public.onecdn.static.microsoft^
+||res-4.public.onecdn.static.microsoft^$important
+||res.df.onecdn.static.microsoft^$important
+||res.public.onecdn.static.microsoft^$important
 ||rewardsprod.trafficmanager.net^
 ||ris-prod.trafficmanager.net^
 ||sccuprodstorageappform.blob.core.windows.net^
@@ -1792,7 +1800,6 @@
 ||settingsfd-geo.trafficmanager.net^
 ||settingsfd-ppe.trafficmanager.net^
 ||settingsfd-sandbox.trafficmanager.net^
-||shellprod.msocdn.com^
 ||social.microsoft.com.nsatc.net*^
 ||sosimply-portala.powerappsportals.com^
 ||spoppe.com*^
@@ -1877,7 +1884,7 @@
 ||windowupdate.org*^
 ||windwosphone.com^
 ||winupdate.org^
-||wise-backup.public.onecdn.static.microsoft^
+||wise-backup.public.onecdn.static.microsoft^$important
 ||wureporting.prod.dcat.dsp.trafficmanager.net^
 ||www.msecn.net^
 ||xandr-g-geo.trafficmanager.net^

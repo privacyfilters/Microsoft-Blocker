@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/whitelist_domains_proper.txt
 # License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 08 December 2026 05:00:44 UTC
-# Version: 2.24.1
+# Last modified: 13 December 2026 08:44:29 UTC
+# Version: 2.25.0
 # Syntax: plain domains (whitelist)
-# Number of entries: 13086
+# Number of entries: 13098
 #
 # # Windows Update
 000001-1y.l.windowsupdate.com
@@ -4058,6 +4058,7 @@ gls.compliance.protection.outlook.com
 glsauth.outlook.office.com
 go.microsoft.com.edgekey.net
 gov.oauth.office.com
+gov.teams.microsoft.us
 grain.outlook.com
 graphconnectorservice-tdf.outlook.com
 graphconnectorservice.outlook.com
@@ -4286,6 +4287,7 @@ infoprotasdataaccess.prod.protection.outlook.com
 informationprotectionkeyvault.gcc.outlook.com
 informationprotectionkeyvault.outlook.com
 informationprotectionkeyvault.protection.outlook.com
+infra.windows365.microsoft.us
 ingestiongls.auth.protection.office.com
 ins0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 insiderrisk.protection.outlook.com
@@ -4582,6 +4584,7 @@ messagingexporter.svc.cloud.microsoft
 mi.svcs.teams.office.com
 microsoft-azure.com
 microsoftactivityfeedservice.outlook.com
+microsoftaik.azure.net
 microsoftforms.outlook.com
 microsoftnewsfeed.outlook.com
 microsoftnewsfeedint.outlook.com
@@ -7257,20 +7260,25 @@ zaf01-sonar.atp.protection.outlook.com
 # # Windows Defender
 ars.smartscreen.microsoft.com
 asia.smartscreen-prod.microsoft.com
+australia.x.cp.wd.microsoft.com
 bf.smartscreen.microsoft.com
 brazil.smartscreen-prod.microsoft.com
+cdn.x.cp.wd.microsoft.com
 crl.microsoft.com
 definitionupdates.microsoft.com
 definitionupdates.microsoft.com.edgekey.net
 endpoint.security.microsoft.com
 europe.smartscreen-prod.microsoft.com
+europe.x.cp.wd.microsoft.com
 mscrl.microsoft.com
 ocs.microsoft.com
 ocsp.microsoft.com
 oneocsp.microsoft.com
 smartscreen.microsoft.com
 unitedkingdom.smartscreen-prod.microsoft.com
+unitedkingdom.x.cp.wd.microsoft.com
 unitedstates.smartscreen-prod.microsoft.com
+unitedstates.x.cp.wd.microsoft.com
 urs.microsoft.com
 urs.smartscreen.microsoft.com
 w.apprep.smartscreen.microsoft.com
@@ -7292,6 +7300,7 @@ winatp-gw-ukw.microsoft.com
 winatp-gw-weu.microsoft.com
 winatp-gw-weu3.microsoft.com
 www.microsoft.com
+x.cp.wd.microsoft.com
 # # Winget / NuGet
 api.nuget.org
 cdn.winget.microsoft.com
@@ -13042,11 +13051,14 @@ sdx.microsoft.com
 software-static.download.prss.microsoft.com
 # # External services on shared infrastructure
 inkscape-windows.github.io
+mx.microsoft
+static.microsoft
 steamcloudlrsuswest.blob.core.windows.net
 steamcloudsaopaulo.blob.core.windows.net
 steamcloudsweden.blob.core.windows.net
 steamcloudtoronto2.blob.core.windows.net
 steamclouduseast2.blob.core.windows.net
+usercontent.microsoft
 # # GitHub services
 ai.azure.com
 api.catalog.azureml.ms
