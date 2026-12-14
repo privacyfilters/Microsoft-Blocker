@@ -4,8 +4,8 @@
 ! Source: https://codeberg.org/privacyfilters/Microsoft-Blocker/raw/branch/main/adblock_dns_nomicrosoft.txt
 ! License: https://codeberg.org/privacyfilters/Microsoft-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 13 December 2026 10:16:24 UTC
-! Version: 2.26.0
+! Last modified: 14 December 2026 10:28:48 UTC
+! Version: 2.27.0
 ! Syntax: Adblock
 ! Number of entries: 2282
 !
@@ -64,6 +64,7 @@
 ||login.msa-int.msidentity.com^
 ||msa.trafficmanager.net*^
 ||msauth.net*^
+||msftauth.com^
 ||msftauth.net*^
 ||officehomeblobs.blob.core.windows.net^
 ||pbidedicated.windows.net*^
@@ -1756,7 +1757,6 @@
 ||msft-dns.com^
 ||msft.com*^
 ||msft.net*^
-||msftauth.com^
 ||msn-int.com*^
 ||msn-ppe.com*^
 ||msn.ai^
